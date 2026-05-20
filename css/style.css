@@ -82,7 +82,8 @@ main {
     flex: 1;
     display: flex;
     justify-content: center;
-    padding: 20px;
+    padding: 10px;
+    overflow-x: hidden;
 }
 
 #app {
@@ -91,6 +92,7 @@ main {
     display: flex;
     flex-direction: column;
     background: var(--bg);
+    box-sizing: border-box;
 }
 
 #app > main {
@@ -100,8 +102,9 @@ main {
     padding: 2rem;
     border-radius: 12px;
     box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
-    margin: 20px auto;
+    margin: 10px auto;
     flex: 1;
+    box-sizing: border-box;
 }
 
 .page-header {
@@ -510,6 +513,10 @@ footer {
     color: #64748b;
     background: white;
 }
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablets (768px to 1024px) */
 @media (max-width: 1024px) {
     .header-nav {
         padding: 1rem 1.5rem;
@@ -517,8 +524,9 @@ footer {
     }
 
     #app > main {
-        margin: 15px auto;
+        margin: 10px auto;
         padding: 1.5rem;
+        border-radius: 8px;
     }
 
     .navbar a {
@@ -592,14 +600,16 @@ footer {
     }
 
     main {
-        padding: 10px;
+        padding: 8px;
+        overflow-x: hidden;
     }
 
     #app > main {
         max-width: 100%;
-        margin: 10px auto;
+        margin: 8px auto;
         padding: 1rem;
-        border-radius: 8px;
+        border-radius: 6px;
+        box-sizing: border-box;
     }
 
     .page-header {
@@ -658,7 +668,6 @@ footer {
         padding: 0.6rem;
         font-size: 13px;
     }
-
     .matching-pair {
         grid-template-columns: 1fr 1fr;
         gap: 0.5rem;
@@ -679,7 +688,8 @@ footer {
         flex-direction: column;
         gap: 0.5rem;
         margin-top: 1rem;
-        padding-top: 1rem;
+        padding: 1rem;
+        border-top: 1px solid var(--border);
     }
 
     button {
@@ -713,7 +723,6 @@ footer {
         margin: 1rem 0;
     }
 
-    /* Rules Page */
     .page-title h1 {
         font-size: 22px;
     }
