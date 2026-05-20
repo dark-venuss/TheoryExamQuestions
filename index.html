@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinamički generator pitanja</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>❓</text></svg>">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="header-nav">
+                <div class="logo-container">
+                    <img src="./images/cropped-object1104439112-1-1.png" alt="School Logo" class="school-logo" id="school-logo">
+                </div>
+                <nav class="navbar">
+                    <a href="./rules.html">Pravila</a>
+                    <a href="./index.html" class="active">Test</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div style="width: 100%; max-width: 800px;">
+                <div class="page-header">
+                    <div></div>
+                    <div id="timer">Preostalo vreme: 120:00</div>
+                </div>
+
+                <div id="progress-bar"><div id="progress-fill"></div></div>
+
+                <div id="question-container">
+                    <div id="loading">Inicijalizovanje testa...</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <button id="prev-btn" disabled>Predhodno</button>
+            <button id="next-btn">Sledeće</button>
+            <button id="submit-btn" class="hidden">Pogledaj svoj rezultat</button>
+            <button id="reset-btn">Resetuj i promeni pitanja</button>
+        </footer>
+    </div>
+    <script src="./app/app.js"></script>
+    <script>
+        // Set active navbar link
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname;
+            const navLinks = document.querySelectorAll('.navbar a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (currentPage.includes('index.html') || currentPage.endsWith('/')) {
+                    if (link.getAttribute('href').includes('index.html')) {
+                        link.classList.add('active');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>

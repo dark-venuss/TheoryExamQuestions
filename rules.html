@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pravila testa - Teorija pitanja</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <div class="header-nav">
+          <div class="logo-container">
+            <img src="./images/cropped-object1104439112-1-1.png" alt="School Logo" class="school-logo" id="school-logo">
+          </div>
+          <nav class="navbar">
+            <a href="./rules.html" class="active">Pravila</a>
+            <a href="./index.html">Test</a>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <div style="width: 100%; max-width: 800px;">
+          <div class="page-title">
+            <h1>📝 Pravila testa</h1>
+          </div>
+
+          <div id="rules-container">
+        <div class="rules-card">
+          <div class="rules-content" id="rules-display">
+            <h2>Pravila i uputstva testa</h2>
+            <ul>
+              <li>
+                <strong>Trajanje:</strong> 120 minuta ukupno vremena za test
+              </li>
+              <li><strong>Ukupno pitanja:</strong> 50 pitanja</li>
+              <li>
+                <strong>Tipovi pitanja:</strong>
+                <ul>
+                  <li>Jedan odgovor (1 tačan odgovor)</li>
+                  <li>Više odgovora (2 ili više tačnih odgovora)</li>
+                  <li>
+                    Popuniti odgovor (otvoreni tekst gde svi odgovori moraju da
+                    se upisu u jednu liniju, odvojeno razmacima)
+                  </li>
+                  <li>Spajanje (spajanje parova)</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Bodovanje:</strong>
+                <ul>
+                  <li>
+                    Vrednost svakog poena je napisano pored broja pitanja.
+                  </li>
+                  <li>Pitanja sa jednim/popunjenim odgovorom: Sve ili ništa</li>
+                  <li>
+                    Pitanja sa više odgovora/spajanja: Delimična bodovanja
+                    dozvoljena ako nema pogrešnih odgovora
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <strong>Navigacija:</strong>
+                <ul>
+                  <li>
+                    Možete se kretati između pitanja koristeći dugmadi
+                    Predhodno/Sledeće
+                  </li>
+                  <li>Možete restartovati test bilo kada</li>
+                  <li>Vaši odgovori se automatski čuvaju dok napredujete</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Upozorenje o vremenu:</strong> Kada ostane manje od 5
+                minuta, timer će postati crven
+              </li>
+              <li>
+                <strong>Automatsko slanje:</strong> Test će biti automatski
+                poslat kada vreme istekne
+              </li>
+              <li>
+                <strong>Rezultati:</strong> Nakon završetka testa, videćete svoj
+                rezultat i da li ste položili test
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="start-test-container">
+          <a href="./index.html" class="btn btn-start">Počni test →</a>
+        </div>
+        </div>
+      </main>
+
+      <footer>
+        <p>&copy; 2026 Sofija Fešiš | EGŠ "Nikola Tesla", Zrenjanin</p>
+      </footer>
+    </div>
+    <script>
+        // Set active navbar link
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname;
+            const navLinks = document.querySelectorAll('.navbar a');
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (currentPage.includes('rules.html')) {
+                    if (link.getAttribute('href').includes('rules.html')) {
+                        link.classList.add('active');
+                    }
+                } else if (currentPage.includes('index.html') || currentPage.endsWith('/')) {
+                    if (link.getAttribute('href').includes('index.html')) {
+                        link.classList.add('active');
+                    }
+                }
+            });
+        });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,2960 @@
+[
+  {
+    "id": 1,
+    "pitanje": "Zaokružiti broj ispred ključne reči kojom se pri kodiranju u programskom jeziku C, u naredbi višestukog grananja obeležavaju vrednosti za koje se ulazi u pojedine grane:",
+    "ponudjeni_odgovori": [
+      "switch",
+      "break",
+      "return",
+      "case"
+    ],
+    "tacni_odgovori": [
+      "case"
+    ]
+  },
+  {
+    "id": 2,
+    "pitanje": "U programskom jeziku C deklarisane su promenljive i dat je deo koda programa: FILE *fp; char str[150]; fp=fopen(\"primer.txt\", \"r\"); fgets(str, 80, fp);",
+    "ponudjeni_odgovori": [
+      "Učitava 80 karaktera iz datoteke i smešta ih u string str",
+      "Učitava maksimalno 150 karaktera iz datoteke i smešta ih u string str",
+      "Učitava string iz datoteke sve dok se ne učita znak za novi red ili 80 karaktera",
+      "Učitava string iz datoteke sve dok se ne učita znak za novi red ili 150 karaktera"
+    ],
+    "tacni_odgovori": [
+      "Učitava string iz datoteke sve dok se ne učita znak za novi red ili 80 karaktera"
+    ]
+  },
+  {
+    "id": 3,
+    "pitanje": "U programu napisanom u programskom jeziku C deklarisana je promenljiva pod tipa int. Upotrebom funkcije fprint (...) upisati deklarisan podatak u standardnu izlaznu datoteku. Zaokružiti broj ispred ispravno napisane naredbe:",
+    "ponudjeni_odgovori": [
+        "fprintf(pod);",
+        "fprintf(\"%d\", pod);",
+        "fprintf(\"%d\", pod, stdin);",
+        "fprintf(stdout, \"%d\", pod);"
+    ],
+    "tacni_odgovori": [
+      "fprintf(stdout, \"%d\", pod);"
+    ]
+  },
+  {
+    "id": 4,
+    "pitanje": "U programskom jeziku C deklarisani su strukturni tipovi podataka Tacka3D (koji definiše tačku u prostoru) i Lopta (određena centrom i poluprečnikom): \n typedef struct { float x, y, z; }Tacka3D; \n { Tacka3D centar; float R;}Lopta;\n Zaokružiti broj ispred ispravno napisane naredbe deklaracije i inicijalizacije promenljive x tipa Lopta, tako da joj centar bude u tački O(2,2,2), a poluprečnik 10cm:",
+    "ponudjeni_odgovori": [
+        
+        "Lopta x={10, {2, 2, 2}};",
+        "Lopta x={2, 2, 2, 10};",
+        "Lopta x={2, 2, 2}, {10};",
+        "Lopta x={{2, 2, 2}, 10};"
+    ],
+    "tacni_odgovori": [
+      "Lopta x={{2,2,2},10};"
+    ]
+  },
+  {
+    "id": 5,
+    "pitanje": "U programu napisanom u programskom jeziku C deklarisana je promenljiva fp koja predstavlja pokazivač na binarnu datoteku i promenljiva podatak u koju će se upisati pročitani podaci iz definisane binarne datoteke. \n Zaokružiti redni broj ispred naredbe koja omogućava učitavanje tri bajta sa trenutne pozicije iz binarne datoteke:",
+    "ponudjeni_odgovori": [
+        "fread(podatak, 24, 1, fp);",
+        "fread(&podatak, 24, 0, fp);",
+        "fread(&podatak, 3, 1, fp);",
+        "fscanf(&podatak, 3, 1, fp);",
+        "fscanf(fp, 3, &podatak);"
+    ],
+    "tacni_odgovori": [
+      "fread(&podatak, 3, 1, fp);"
+    ]
+  },
+  {
+    "id": 6,
+    "pitanje": "U programu napisanom u programskom jeziku C deklarisana je promenljiva fp koja predstavlja pokazivač na binarnu datoteku i promenljiva podatak u koju će se upisati pročitani podaci iz definisane binarne datoteke. \n Zaokružiti redni broj ispred naredbe koja omogućava upis tri bajta u binarnu datiteku:",
+    "ponudjeni_odgovori": [
+      "fprintf(&podatak, 3, 1, fp);",
+        "fprintf(fp, 3, &podatak);",
+        "fwrite(podatak, 24, 1, fp);",
+        "fwrite(&podatak, 24, 0, fp);",
+        "fwrite(&podatak, 3, 1, fp);"
+    ],
+    "tacni_odgovori": [
+      "fwrite(&podatak, 3, 1, fp);"
+    ]
+  },
+  {
+    "id": 7,
+    "pitanje": "Data je naredba deklaracije, a zatim i naredba formatiranog izlaza:\n float x = 5.56; \n printf(\"x = %f\\tx %g\\n\", x, x); \nNakon izvršenja ovih naredbi na ekranu će se prikazati vrednosti promenljivih u zadatom formatu. Zaokružiti broj ispred tačnog odgovora:",
+    "ponudjeni_odgovori": [
+      "x = 5.560000e+000 x= 0",
+      "x = 5.560000 x = 5.560000e+000",
+      "x = 5.560000 x = 5.56",
+      "x = 5.56 x = 5.560000e+000"
+    ],
+    "tacni_odgovori": [
+      "x = 5.560000 x = 5.56"
+    ]
+  },
+  {
+    "id": 8,
+    "pitanje": " Deklarisana je celobrojna promenljiva i dodeljena joj je vrednost logičkog izraza:\n int x; \nx = 1==10>5;\n Imajući u vidu prioritet operatora, odrediti vrednost promenljive h posle izvršenja ove naredbe. Zaokružiti broj ispred traženog odgovora:",
+    "ponudjeni_odgovori": [
+      "promenljiva dobija vrednost logičke neistine, tj. x = 0",
+      "promenljiva dobija vrednost logičke istine, tj. x = 1",
+      "vrednost logičkog izraza se ne može dodeliti celobrojnoj promenljivoj",
+      "promenljiva dobija vrednost logičke istine, tj. bilo koji broj različit od 0"
+    ],
+    "tacni_odgovori": [
+      "promenljiva dobija vrednost logičke istine, tj. x = 1"
+    ]
+  },
+  {
+    "id": 9,
+    "pitanje": "Deklarisane su dve celobrojne promenljive. Promenljiva a dobija vrednost unosom sa tastature. Zatim se vrednost logičkog izraza dodeljuje promenljivoj h:\n int x;\nscanf(\"%d\", &a);\nx = 10!=5 ||a<2;\n Imajući u vidu prioritet operatora, odrediti vrednost promenljive h posle izvršenja ove naredbe. Zaokružiti broj ispred traženog odgovora:",
+    "ponudjeni_odgovori": [
+      "ukoliko se zagradama ne odrediti redosled izvršavanja operacija u ovom izrazu,dolazi do greške, tj. „pucanja“ programa",
+      "bez obzira na vrednost koja se unese u promenljivu a, vrednost izraza je uvek \"tačno\",tj. x = 1",
+      "bez obzira na vrednost koja se unese u promenljivu a, vrednost izraza je uvek \"netačno\", tj. x = 0",
+      "vrednost izraza zavisi od promenljive a i ne može se jednoznačno odrediti ukoliko nije poznata vrednost upisana u promenljivu a"
+    ],
+    "tacni_odgovori": [
+      "bez obzira na vrednost koja se unese u promenljivu a, vrednost izraza je uvek \"tačno\",tj. x = 1"
+    ]
+  },
+  {
+    "id": 10,
+    "pitanje": "U sledećem zadatku zaokružiti broj ispred traženog odgovora. Data je naredba u C jeziku. Naredba proverava da li je broj paran ili neparan. Proceniti koja naredba daje tačno rešenje",
+    "ponudjeni_odgovori": [
+      "(broj % 2 == 1) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");",
+      "(broj % 2) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");",
+      "(broj % 2 == 0) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");",
+      "(broj & 1 ) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");",
+      "(broj & 0x1 == 0) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");",
+      "(broj & 1 == 1) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");"
+    ],
+    "tacni_odgovori": [
+      "(broj % 2 == 0) ? printf(\"PARAN!!\") : printf(\"NEPARAN!!\");"
+    ]
+  },
+  {
+    "id": 11,
+    "pitanje": "Kod dat u tekstu zadatka treba realizovati pomoću jedne if naredbe. Zaokružiti broj ispred ponuđenog tačnog odgovora:\nif(x>1)\n{\n\t if(x<6) \n\t\t y = 4;\n}",
+    "ponudjeni_odgovori": [
+      "if(x>1 && x<6 ) y=4;",
+      "if(x>1 || x<6 ) y=4;",
+      "if(x<1 || x>6 ) y=4;",
+      "if(!(x<=1 || x>=6)) y=4;"
+    ],
+    "tacni_odgovori": [
+      "if(x>1 && x<6 ) y=4;"
+    ]
+  },
+  {
+    "id": 12,
+    "pitanje": "Dat je deo koda na programskom jeziku C:\nfor(j=0; j<n; j++) \n\t if(a[j]>0) s+=a[j];\n\t else break;\n Svaka for petlja može se napisati korišćenjem while i do-while naredbe. Zaokružiti broj ispred ponuđenog koda koji je ekvivlentan kodu datom u tekstu zadatka:",
+    "ponudjeni_odgovori": [
+      "j=0;\n while(j<n && a[j]>0) s+=a[j++];",
+      "j=0;\n while(j<n && a[j++]>0) s+=a[j];",
+      "j=0;\n while(j<n || a[j]>0) s+=a[j++];",
+      "j=0;\n while(j<n && a[j]<=0) s+=a[j++];"
+    ],
+    "tacni_odgovori": [
+      "j=0;\n while(j<n && a[j]>0) s+=a[j++];"
+    ]
+  },
+  {
+    "id": 13,
+    "pitanje": "Data je deklaracija promenljivih unsigned a, b i deo koda u programskom jeziku C. Odrediti šta se nalazi kao rezultat u promenljivoj x i y nakon izvršenja datog koda. Zaokružiti broj ispred traženog odgovora:\nunsigned a, b, x, y, temp;\nx=a*b;\nwhile(b) temp=a%b, a=b, b=temp;\ny=b;\nx/=y;\n",
+    "ponudjeni_odgovori": [
+      "x je proizvod a i b, a y je količnik a sa b",
+      "x je najmanji zajednički sadržalac za a i b, a y najveći zajednički delilac za a i b",
+      "x je najveći zajednički delilac za a i b, a y najmanji zajednički sadržalac za a i b",
+      "bez obzira na vrednosti promenljivih, dolazi do greške u poslednjoj naredbi koda",
+      "dolazi do grešeke jer petlja ponavlja samo prvu naredbu usled izostanka vitičastih zagrada na telu petlje"
+    ],
+    "tacni_odgovori": [
+      "bez obzira na vrednosti promenljivih, dolazi do greške u poslednjoj naredbi koda"
+    ]
+  },
+  {
+    "id": 14,
+    "pitanje": "Data je deklaracija promenljivih pod, br i deo koda u programskom jeziku C. Zaključitišta predstavlja vrednost koju promenljiva br dobije izvršenjem koda:\n unsigned pod, br;\npod=128;\nbr=0;\nwhile(pod!=0)\n{\n\tif(pod & 0x1)\n\tbr++;\n\tpod>>=0x1;\n}\nZaokružiti broj ispred traženog odgovora:",
+    "ponudjeni_odgovori": [
+      "Broj jedinica u binarnom zapisu broja pod",
+      "Broj nula u binarnom zapisu broja pod",
+      "Broj cifara u binarnom zapisu broja pod",
+      "Broj cifara u heksadecimalnom zapisu broja pod"
+    ],
+    "tacni_odgovori": [
+      "Broj jedinica u binarnom zapisu broja pod"
+    ]
+  },
+  {
+    "id": 15,
+    "pitanje": "Zaokružiti broj ispred traženog odgovora: Dat je deo koda na programskom jeziku C, koji kontroliše unos celobrojne promenljive n. Odrediti vrednosti koje promenljiva n može dobiti.\ndo{\n\tprintf(\"Unesite N:\\nN = \");\n\tscanf(\"%d\",&n);\n\tif(n & 1) printf(\"Greska.\\n\");\n}while(n & 1);",
+    "ponudjeni_odgovori": [
+      "Omogućava unos neparnog prirodnog broja",
+      "Omogućava unos samo pozitivnog prirodnog broja",
+      "Omogućava unos samo negativnog prirodnog broja",
+      "Omogućava unos parnog prirodnog broja",
+      "Omogućava unos samo neparnog pozitivnog prirodnog broja"
+    ],
+    "tacni_odgovori": [
+      "Omogućava unos parnog prirodnog broja"
+    ]
+  },
+  {
+    "id": 16,
+    "pitanje": "Data je deklaracija promenljivih i deo programskog koda:\nint i, temp, n = 11;\nint x[30]={ -3, -1, -2, -2, 1, 4, 3, 1, 5, -8, 5};\ntemp=x[0];\ni=0;\nwhile(i<n-1)\nx[i++]=x[i+1];x[n-1]=temp;\nProsuditi na osnovu naredbi koje će biti izvršene u while ciklusu kako će izgledati transformisan niz x od n elemenata. Zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "x[ ] ={ 5, -3, -1, -2, -2, 1, 4, 3, 1, 5, -8 }",
+      "x[ ] ={ -1, -2, -2, 1, 4, 3, 1, 5, -8, 5, -3 }",
+      "x[ ] ={ -2, 0, -1, -1, 2, 5, 4, 2, 6, -7, 6 }",
+      "x[ ] ={ -1, -2, -2, 1, 4, 3, 1, 5, -8, 5 }"
+    ],
+    "tacni_odgovori": [
+      "x[ ] ={ -1, -2, -2, 1, 4, 3, 1, 5, -8, 5, -3 }"
+    ]
+  },
+  {
+    "id": 17,
+    "pitanje": "U programskom jeziku C je data deklaracija promenljivih, a kasnije u kodu izvršen poziv funkcije na sledeći način:\nint k, i;\nchar lista[10][50], ime[50];\nif( Formiraj(lista[i], ime, k) == NULL) { ...}\nNa osnovu poziva, proceniti kakvog je oblika prototip funkcije i zaokružiti broj ispred tačno napisanog prototipa:",
+    "ponudjeni_odgovori": [
+      "void *Formiraj(char s1, char s2, int x);",
+      "char Formiraj(char *s1, char *s2, int x);",
+      "int *Formiraj(char s1[], char s2[], int x);",
+      "int Formiraj(char s1[], char s2[], int x);",
+      "char *Formiraj(char s1, char s2, int x);"
+    ],
+    "tacni_odgovori": [
+      "int *Formiraj(char s1[], char s2[], int x);"
+    ]
+  },
+  {
+    "id": 18,
+    "pitanje": "U programskom jeziku C je data deklaracija promenljivih, a kasnije u kodu izvršen poziv funkcije na sledeći način:\nint x, y, i, j;\nfloat **mat, *vek, z;\nmat[i] = Formiraj(x, 0.5);\nNa osnovu poziva, proceniti kakvog je oblika prototip funkcije i zaokružiti broj ispredtačnonnapisanog prototipa:",
+    "ponudjeni_odgovori": [
+      "float Formiraj(int n, float m);",
+      "void *Formiraj(int n, int m);",
+      "float *Formiraj(float n, int m);",
+      "float *Formiraj(int n, float m);",
+      "float **Formiraj(int n, float m);"
+    ],
+    "tacni_odgovori": [
+      "float *Formiraj(int n, float m);"
+    ]
+  },
+  {
+    "id": 19,
+    "pitanje": "Dat je kod rekurzivne funkcije napisan u programskom jeziku C:\nvoid prikaz(int k, intn{\n\tprintf(\"%d\\t\",k);if(k<n)\n\tprikaz(k+1,n);\n\tprintf(\"%d\\t\",k);\n}\nProceniti šta će se desiti ako se funkcija pozove naredbom: prikaz(4,10); Zaokružiti broj ispred tačnog odgovora:",
+    "ponudjeni_odgovori": [
+      "4 5 6 7 8 9 10",
+      "4 5 6 7 8 9 10 9 8 7 6 5 4",
+      "4 5 6 7 8 9 10 10 9 8 7 6 5 4",
+      "10 9 8 7 6 5 4"
+    ],
+    "tacni_odgovori": [
+      "4 5 6 7 8 9 10 10 9 8 7 6 5 4"
+    ]
+  },
+  {
+    "id": 20,
+    "pitanje": "U programskom jeziku C dat je prototip funkcije funkcija() i deklarisane su promenljive u funkciji main(). U ponuđenim odgovorima dati su pozivi funkcije za deklarisane promenljive.\n void funkcija(int *x, int *y, int **p);\nvoid main(){\n\tint a=5, b=7, c=15, *poc;\n\tpoc = &c;\n}\nZaokružiti redni broj ispred ispravno zapisanog poziva deklarisane funkcije:",
+    "ponudjeni_odgovori": [
+      "funkcija(a, b, &poc);",
+      "funkcija(&a, &b, &poc);",
+      "funkcija(&a, &b, poc);",
+      "c = funkcija(&a, &b, &poc);"
+    ],
+    "tacni_odgovori": [
+      "funkcija(&a, &b, &poc);"
+    ]
+  },
+  {
+    "id": 21,
+    "pitanje": "U programskom jeziku C deklarisani su strukturni tipovi podataka Tacka (određena koordinatama), Poligon (određen brojem i koordinatama temena) i Piramida (određena tipom osnove – trougao, četvorougao... i visinom). Potom je deklarisana i promenljiva tipa *Piramida:\n typedef struct{float x, y;}Tacka;\ntypedef struct {int brojTemena; Tacka temena[10]; }Poligon;\ntypedef struct { Poligon osnova; float visina; }Piramida;\nPiramida *p;\n Zaokružiti broj ispred naredbe kojom se broj temena osnove piramide na koju pokazuje deklarisani pokazivač *p, postavlja na 6:",
+    "ponudjeni_odgovori": [
+      "p.osnova.brojTemena=6;",
+      "p.osnova->brojTemena=6;",
+      "p->osnova.brojTemena=6;",
+      "p->osnova[brojTemena]=6;",
+      "p->osnova->brojTemena=6;"
+    ],
+    "tacni_odgovori": [
+      "p->osnova.brojTemena=6;"
+    ]
+  },
+  {
+    "id": 22,
+    "pitanje": "Navedeni su iskazi koji se odnose na definiciju while ciklusa. Zaokružiti brojeve ispred TAČNIH iskaza:",
+    "ponudjeni_odgovori": [
+      "while ciklus se izvršava sve dok je uslov logička neistina (jednak nuli)",
+      "while ciklus se koristi kada se zna koliko će se puta ciklus izvršavati",
+      "u while ciklusu se uvek prvo proverava da li je uslov logička istina, te ako jeste naredba se izvršava",
+      "kod while ciklusa se može desiti da se telo ciklusa ne izvrši nijednom (na početku uslov nije zadovoljen)."
+    ],
+    "tacni_odgovori": [
+      "u while ciklusu se uvek prvo proverava da li je uslov logička istina, te ako jeste naredba se izvršava",
+      "kod while ciklusa se može desiti da se telo ciklusa ne izvrši nijednom (na početku uslov nije zadovoljen)."
+    ]
+  },
+  {
+    "id": 23,
+    "pitanje": "Navedeni su iskazi koji se odnose na definiciju do while ciklusa. Zaokružiti brojeve ispred TAČNIH iskaza:",
+    "ponudjeni_odgovori": [
+      "Koristi se kada se ne zna koliko će se puta ciklus ponavljati,",
+      "Prvo se izvršava telo ciklusa, a zatim izračunava vrednost logičkog izraza. Ako se dobije logička neistina, ciklus se ponovno izvršava",
+      "Ciklus se završava kada uslov dobija vrednost logičke istine",
+      "Ciklus se izvršava barem jednom"
+    ],
+    "tacni_odgovori": [
+      "Koristi se kada se ne zna koliko će se puta ciklus ponavljati,",
+      "Ciklus se izvršava barem jednom"
+    ]
+  },
+  {
+    "id": 24,
+    "pitanje": "Zaokružiti brojeve ispred ponuđenih tvrdnji koje predstavljaju tačne nastavke izjave koja se odnose na povratnu vrednost funkcije fopen: \nPri pokušaju da datoteku otvorimo za čitanje, funkcija fopen",
+    "ponudjeni_odgovori": [
+      "ako datoteka ne postoji, izaziva grešku koja dovodi do pucanja programa",
+      "ako datoteka ne postoji, kreira praznu datoteku, postavlja se na njen početak i vraća pokazivač na tu datoteku",
+      "vraća NULL pokazivač ako datoteka ne postoji",
+      "ako datoteka postoji, vraća pokazivač na tu datoteku"
+    ],
+    "tacni_odgovori": [
+      "vraća NULL pokazivač ako datoteka ne postoji",
+      "ako datoteka postoji, vraća pokazivač na tu datoteku"
+    ]
+  },
+  {
+    "id": 25,
+    "pitanje": "Date su naredbe deklaracije promenljivih (sa i bez inicijalizacije vrednosti) napisane na programskom jeziku C. Zaokružiti brojeve ispred ispravno napisanih naredbi deklaracije promenljivih:",
+    "ponudjeni_odgovori": [
+      "int a=b=c=5;",
+      "int a=5, b=5, c=5;",
+      "char zn=\"a\";",
+      "long a; b=5; c;",
+      "int a=0xf2;",
+      "char zn='\b';"
+    ],
+    "tacni_odgovori": [
+      "int a=5, b=5, c=5;",
+      "int a=0xf2;",
+      "char zn='\\b';"
+    ]
+  },
+  {
+    "id": 26,
+    "pitanje": "Deklarisane su sledeće promenljive:\nfloat x, z;\nconst float y;\nZaokružiti brojeve ispred NEISPRAVNO napisanih naredbi dodele vrednosti promenljivama:",
+    "ponudjeni_odgovori": [
+      "x %= y;",
+      "x =+ 5;",
+      "x += y + 5;",
+      "x =/ y + 5;",
+      "y = x + z;",
+      "x = z = y + 5;"
+    ],
+    "tacni_odgovori": [
+      "x %= y;",
+      "x =/ y + 5;",
+      "y = x + z;"
+    ]
+  },
+  {
+    "id": 27,
+    "pitanje": "Data je naredba deklaracije int a, b; Imajući u vidu datu deklaraciju, zaokružiti brojeve ispred NEISPRAVNO napisanih naredbi formatiranog unosa podataka:",
+    "ponudjeni_odgovori": [
+      "scanf(\"%d%f\", &a, &b);",
+      "scanf(\"%d%*d\", &a, &b);",
+      "scanf(\"%d%d\", &a, &b);",
+      "scanf(\"%d%d\", a, b);",
+      "scanf(\"%d%*d\", &a);",
+      "scanf(\"%5d%5d\", &a, &b);"
+    ],
+    "tacni_odgovori": [
+      "scanf(\"%d%f\", &a, &b);",
+      "scanf(\"%d%*d\", &a, &b);",
+      "scanf(\"%d%d\", a, b);"
+    ]
+  },
+  {
+    "id": 28,
+    "pitanje": "Date su naredbe deklaracije i inicijalizacije jednodomenzionalnog niza celih brojeva u programskom jeziku C. Zaokružiti brojeve ispred ispravno napisanih naredbi deklaracije i inicijalizacije jednodimenzionalnog niza:",
+    "ponudjeni_odgovori": [
+      "int a[10]={1,2,3};",
+      "int a[5]={-3, -2, -1, 0, 1, 2, 3};",
+      "int a[]={10,20,30,40,50};",
+      "int[5] a={1, 2, 3, 4, 5};",
+      "int a={10,20,30,40,50};",
+      "int a[5]={'1', '2', '3', '4', '5'};"
+    ],
+    "tacni_odgovori": [
+      "int a[10]={1,2,3};",
+      "int a[]={10,20,30,40,50};",
+      "int a[5]={'1', '2', '3', '4', '5'};"
+    ]
+  },
+  {
+    "id": 29,
+    "pitanje": "Termin „adresna aritmetika“ se odnosi na izvođenje aritmetičkih operacija nad pokazivačima. Analizirati date iskaze koji definišu dozvoljene aritmetičke operacije nad pokazivačima. Zaokružiti brojeve ispred tačnih iskaza:",
+    "ponudjeni_odgovori": [
+      "Dodela vrednosti jednog pokazivača drugom.",
+      "Dodavanje racionalnog podatka na vrednost pokazivača i oduzimanje racionalnog podatka od vrednosti pokazivača.",
+      "Oduzimanje i upoređivanje dva pokazivača.",
+      "Identifikator niza je pokazivač na početak niza i može mu se menjati vrednost",
+      "Upoređivanje pokazivača sa NULL.",
+      "Sabiranjem dva pokazivača, dobija se novi pokazivač."
+    ],
+    "tacni_odgovori": [
+      "Dodela vrednosti jednog pokazivača drugom.",
+      "Oduzimanje i upoređivanje dva pokazivača.",
+      "Upoređivanje pokazivača sa NULL."
+    ]
+  },
+  {
+    "id": 30,
+    "pitanje": "Naredbama programskog jezika C, data je deklaracija jedne simboličke konstante i jedne konstantne promenljive:\n#define k 50 …\nint m=100; …\nZaokružiti brojeve ispred ispravno napisanih naredbi deklaracije dvodimenzionalnog niza celih brojeva (matrice):",
+    "ponudjeni_odgovori": [
+      "int a [ k ][ k ];",
+      "int b [ k ][ m ]; ",
+      "int c [ k ][ 10 ];",
+      "int x [100 ][ 50];",
+      "int y [10, 10];",
+      "int z [ m ][ 10 ]"
+    ],
+    "tacni_odgovori": [
+      "int a [ k ][ k ];",
+      "int c [ k ][ 10 ];",
+      "int x [100 ][ 50];"
+    ]
+  },
+  {
+    "id": 31,
+    "pitanje": "Data je naredba u C jeziku, koja temperaturu u Celzijusima tempc pretvara u temperaturu u Farenhajtima tempf. Podaci tempc i tempf su realni brojevi obične tačnosti. Proceniti koji izrazi daju tačno rešenje.",
+    "ponudjeni_odgovori": [
+      "temf = (9 / 5) * temc + 32;",
+      "temf = 9 / 5 * temc + 32;",
+      "temf = 9 * temc / 5 + 32;",
+      "temf = 32 + 9 * temc / 5;"
+    ],
+    "tacni_odgovori": [
+      "temf = 9 * temc / 5 + 32;",
+      "temf = 32 + 9 * temc / 5;"
+    ]
+  },
+  {
+    "id": 32,
+    "pitanje": "Data je if-else naredba:\nif(a==3 || a==5) p++;\nelse p--;\nZaokružiti brojeve ispred koda koji predstavlja datu stukturu prikazanu pomoću jedne switch naredbe:",
+    "ponudjeni_odgovori": [
+      "switch(a){\n\tcase 3: p++; break;\n\tcase 5: p++; break;\n\tdefault: p--;\n}",
+      "switch(a){\n\tcase 3: case 5: p++; break;\n\tp--;\n}",
+      "switch(a){\n\tcase 3: case 5: p++; break;\n\tdefault: p--;\n}",
+      "switch(a){\n\tcase 3: case 5: p++;\n\tdefault: p--;\n}"
+    ],
+    "tacni_odgovori": [
+      "switch(a){\n\tcase 3: p++; break;\n\tcase 5: p++; break;\n\tdefault: p--;\n}",
+      "switch(a){\n\tcase 3: case 5: p++; break;\n\tdefault: p--;\n}"
+    ]
+  },
+  {
+    "id": 33,
+    "pitanje": "U programu na programskom jeziku C izvršena je sledeća deklaracija, a kasnije i rezervacija memorijskog prostora za niz realnih brojeva obične talnosti dužine n:\nfloat *B;\nnt n;\nB=calloc(n,sizeof(float));\nOznači ispravno napisane naredbe za PRIKAZ i-tog elementa niza B:",
+    "ponudjeni_odgovori": [
+      "printf(\"%f\", B[i]);",
+      "printf(\"%f\", &B[i]);",
+      "printf(\"%f\", B+i);",
+      "printf(\"%p\", *(B+i));",
+      "printf(\"%f\", *(B+i));"
+    ],
+    "tacni_odgovori": [
+      "printf(\"%f\", B[i]);",
+      "printf(\"%f\", *(B+i));"
+    ]
+  },
+  {
+    "id": 34,
+    "pitanje": "U programu na programskom jeziku C izvršena je sledeća deklaracija, a kasnije i rezervacija memorijskog prostora za niz realnih brojeva obične talnosti dužine n:\nfloat *B;\nint n;\nB=calloc(n,sizeof(float));\nOznači ispravno napisane naredbe za UNOS i-tog elementa niza B:",
+    "ponudjeni_odgovori": [
+      "scanf(\"%f\", B[i]);",
+      "scanf(\"%f\", B+i);",
+      "scanf(\"%p\", B+i);",
+      "scanf(\"%f\", &B[i]);",
+      "scanf(\"%f\", *(B+i));"
+    ],
+    "tacni_odgovori": [
+      "scanf(\"%f\", B+i);",
+      "scanf(\"%f\", &B[i]);"
+    ]
+  },
+  {
+    "id": 35,
+    "pitanje": "Dati su prototipovi funkcija napisani u programskom jeziku C. Zaokružiti brojeve ispred ispravno napisanih prototipova funkcija:",
+    "ponudjeni_odgovori": [
+      "float* pp1(int a, int b, int c);",
+      "int pp2(int a[][10], int n);",
+      "int pp3(int a[], n; float b);",
+      "void pp4(int *a, int n);",
+      "int pp5(int a[][], int n);",
+      "int pp6(int a[], int n);",
+      "int pp7(int a, b, c);",
+      "float[ ] pp8(float a[ ], int n);"
+    ],
+    "tacni_odgovori": [
+      "float* pp1(int a, int b, int c);",
+      "int pp2(int a[][10], int n);",
+      "void pp4(int *a, int n);",
+      "int pp6(int a[], int n);"
+    ]
+  },
+  {
+    "id": 36,
+    "pitanje": "Zaokružiti brojeve ispred ponuđenih tvrdnji koje predstavljaju tačne nastavke izjave koja se odnose na povratnu vrednost funkcije fopen: Pri pokušaju da datoteku otvorimo za pisanje, funkcija fopen...",
+    "ponudjeni_odgovori": [
+      "ako datoteka ne postoji, kreira praznu datoteku, postavlja se na njen početak i vraća pokazivač na tu datoteku",
+      "vraća NULL pokazivač ako datoteka ne postoji",
+      "ako datoteka postoji, izlazi upozorenje da će njen sadržaj biti uništen pri otvaranju",
+      "ako datoteka ne postoji, izaziva grešku koja dovodi do pucanja programa",
+      "ako datoteka postoji, uništava njen sadržaj bez upozorenja"
+    ],
+    "tacni_odgovori": [
+      "ako datoteka ne postoji, kreira praznu datoteku, postavlja se na njen početak i vraća pokazivač na tu datoteku",
+      "ako datoteka postoji, uništava njen sadržaj bez upozorenja"
+    ]
+  },
+  {
+    "id": 37,
+    "pitanje": "U programskom jeziku C je deklarisana nizovna promenljiva: \nint niz[10];\nZaokružiti brojeve ispred ispravno napisanih naredbi čitanja niza celih brojeva dužine 10 iz binarnog fajla na koji pokazuje pokazivač *in:",
+    "ponudjeni_odgovori": [
+      "fread(niz, sizeof (int), 10, in);",
+      "fread(&niz, sizeof (int), 10, in);",
+      "fread(&niz, sizeof niz, 1, in);",
+      "fread(niz, sizeof niz, 1, in);",
+      "fread(niz, sizeof (niz), 1, *in);",
+      "fread(niz, sizeof (int)*10, in);"
+    ],
+    "tacni_odgovori": [
+      "fread(niz, sizeof (int), 10, in);",
+      "fread(niz, sizeof niz, 1, in);"
+    ]
+  },
+  {
+    "id": 38,
+    "pitanje": "U programskom jeziku C deklarisan je strukturni tip podataka Ucenik, a zatim i promenljiva tipa Ucenik:\ntypedef struct\n{\n\tchar ime[50];\n\tint razred;\n\tint\n\tocene[10];\n}Ucenik; …\nint i; Ucenik x;\nZaokruživanjem obeležiti ispravne načine pristupa poljima strukturne promenljive x:",
+    "ponudjeni_odgovori": [
+      "x.ocene[i]",
+      "*x.razred",
+      "x->ime",
+      "x[i].ocene",
+      "x.ime"
+    ],
+    "tacni_odgovori": [
+      "x.ocene[i]",
+      "x.ime"
+    ]
+  },
+  {
+    "id": 39,
+    "pitanje": "U programskom jeziku C deklarisan je strukturni tip podataka Putovanje, a zatim i promenljiva tipa *Putovanje: \ntypedef struct\n{\n\tchar start[50], cilj[50];\n\tint kilometraza;\n}Putovanje; …\nPutovanje *p;",
+    "ponudjeni_odgovori": [
+      "*p->kilometraza",
+      "(*p).kilometraza",
+      "&p->kilometraza",
+      "p->start",
+      "*(p).start"
+    ],
+    "tacni_odgovori": [
+      "(*p).kilometraza",
+      "&p->kilometraza",
+      "p->start"
+    ]
+  },
+  {
+    "id": 40,
+    "pitanje": "Dat je prototip funkcije napisan u programskom jeziku C:\n void Saberi(int n, int *a, int *b); \nU main funkciji date su sledeće deklaracije promenljivih: \nint x[50][50], y[50], m, j, i; \nZaokružiti brojeve ispred ispravno napisanih poziva deklarisane funkcije:",
+    "ponudjeni_odgovori": [
+      "Saberi(m, y[i], y[i+1]);",
+      "Saberi(y[i], x[i], x[i+1]);",
+      "Saberi(m, y, x[i][j]);",
+      "Saberi(y, x[i], x[i+1]);",
+      "Saberi(10, y, x[0]);",
+      "Saberi(x[i][j], x[i], x[j]);"
+    ],
+    "tacni_odgovori": [
+      "Saberi(y[i], x[i], x[i+1]);",
+      "Saberi(10, y, x[0]);",
+      "Saberi(x[i][j], x[i], x[j]);"
+    ]
+  },
+  {
+    "id": 41,
+    "pitanje": "Dat je prototip funkcije napisan u programskom jeziku C:\nvoid Umetni(char *a, char k);\nU main funkciji date su sledeće deklaracije promenljivih:\nchar s1[20], *s2, s3;\nZaokružiti brojeve ispred ispravno napisanih poziva deklarisane funkcije:",
+    "ponudjeni_odgovori": [
+      "Umetni(s2, s1[i]);",
+      "Umetni(s2, s1);",
+      "Umetni(s2, 'A');",
+      "Umetni(s1, s3);",
+      "Umetni(*s2, s3);",
+      "Umetni(s3, &s1);"
+    ],
+    "tacni_odgovori": [
+      "Umetni(s2, s1[i]);",
+      "Umetni(s2, 'A');",
+      "Umetni(s1, s3);"
+    ]
+  },
+  {
+    "id": 42,
+    "pitanje": "Data su naredba deklaracije, a zatim i naredba formatiranog unosa vrednosti u promenljive, napisana na programskom jeziku C:\nint x, y;\nscanf(\"%3i%3i\", &x, &y);\nSledi tastaturni unos u obliku: 12345 12345\nZa svaku promenljivu odrediti i na odgovarajuću liniju upisati, koju će vrednost promenljiva imati po izvršenju naredbi: x = ?, y = ?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "123 45"
+    ]
+  },
+  {
+    "id": 43,
+    "pitanje": "Data je deklaracija promenljivih int a=3, b=15;\nIzračunati vrednost koju će promenljive imati po izvršenju sledeće naredbe:\nb %= ++ a; a = ?, b = ?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "4 3"
+    ]
+  },
+  {
+    "id": 44,
+    "pitanje": "Odrediti vrednosti koje će promenljive x i y imati po izvršenju sledećeg koda:\nint x=10; int y=20;\nif(x>50)\n\tx-=10;\n\ty+=10;\nUpisati dobijene vrednosti na predviđene linije: x = ?, y = ?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "10 30"
+    ]
+  },
+  {
+    "id": 45,
+    "pitanje": "RU programskom jezuku C deklarisane su dve celobrojne promenljive:\nint x=0, izbor;\nZa date vrednosti promeljive izbor, odredi vrednost promeljive x po izvršenju sledeće naredbe višestukog grananja i upisati ih na predviđene linije:\nswitch(izbor)\n{\n\tcase 1: x += 1;\n\tcase 2: x += 2; break;\n\tcase 3: x += 3;\n\tdefault: x = 100;\n\tcase 4: x += 4;\n\tcase 5: x += 5;\n} izbor 3 =? izbor 10 =? izbor 4 =? izbor 2 =?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "109 109 9 2"
+    ]
+  },
+  {
+    "id": 46,
+    "pitanje": "Naredbama programskog jezika C deklarisana je pravougaona matrica i tri celobrojne promenljive:\nint mat[10][20]; int x, N, M;\ngde N predstavlja broj vrsta, a M broj kolona pravougaone matrice mat.\nDopuniti izrazima koji nedostaju kôd petlje koja ima zadatak da duplira sve elemente poslednje kolone matrice:\nfor(x = 0; x < ___ ; x++)\nmat[ ___][ ___ ] *= 2;",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "N x M-1"
+    ]
+  },
+  {
+    "id": 47,
+    "pitanje": "Data su sledeće deklaracije: int p[200], i, n, k; A zatim i deo koda koji treba da iz niza p dužine n, sažimanjem IZBACI elemenat niza sa pozicije k, a zatim ažurira novu dužinu niza.\nImajući u vidu datu inicijalizaciju petlje, u predviđena polja unesi odgovarajuće elemente prepisivanjem izraza iz liste ponuđenih izraza (podrazumevati da su sve potrebne promenljive inicijalizovane):\nfor(i=k; i  ___ ; ___)\n ___= ___ ; \nn--;\np[i+1] \np[i-1]\n p[i]\n p[k]\ni++\ni--\n<n\n<n-1",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "<n-1 i++ p[i] p[i+1]"
+    ]
+  },
+  {
+    "id": 48,
+    "pitanje": "Naredbama programskog jezika C deklarisana je pravougaona matrica i tri celobrojne promenljive:\nint mat[10][20]; int k, N, M;\ngde N predstavlja broj vrsta, a M broj kolona pravougaone matrice mat. Dopuniti izrazima koji nedostaju kôd petlje koja ima zadatak da duplira sve elemente prve vrste matrice: \nfor(k=0; k<  ___  ; k++) \nmat[___][___] *=2;",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "M 0 k"
+    ]
+  },
+  {
+    "id": 49,
+    "pitanje": "Dati su izrazi formirani korišćenjem matematičkih operatora. Vodeći računa o tipovima podataka, odrediti vrednosti datih izraza i upisati ih liniju u produžetku. Ako izraz izaziva grešku, umesto vrednosti, napisati error\n 10 / 4. = ___\n10. / 5 = ___\n-10 % 3 = ___\n10. % 5 = ___ \n10 % (-3) = ___\n(100/3) % 6 = ___",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "2.5 2.0 -1 error 1 3"
+    ]
+  },
+  {
+    "id": 50,
+    "pitanje": "Date su sledeće deklaracije: int p[200], i, n, pom;\nA zatim i deo koda koji treba da vrši ciklično pomeranje elemenata niza p dužine n, za jedno mesto udesno. U kodu nedostaju neki od elemenata.\nImajući u vidu datu inicijalizaciju petlje, u predviđena polja unesi odgovarajuće elemente prepisivanjem izraza iz liste ponuđenih izraza (podrazumevati da su sve potrebne promenljive inicijalizovane)\n pom = ___ ;\n for(i=n-2; i ___ ; ___ )\n ___ = ___;\n ___ = pom;\n\np [ 0 ] \n p [ n-1 ]\np [ n ]\np [ i + 1]\np [ i - 1]\np [ i ]\ni ++\n i - -\n>=0\n>0",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "p[n-1] >=0 i-- p[i+1] p[i] p[0]"
+    ]
+  },
+  {
+    "id": 51,
+    "pitanje": "Data su sledeće deklaracije: int p[200], i, n, k, x;\nA zatim i deo koda koji treba da u niz p dužine n UBACI (insertuje) elemenat x na poziciju k, a zatim ažurira novu dužinu niza.\nImajući u vidu datu inicijalizaciju petlje, u predviđena polja unesi odgovarajuće elemente prepisivanjem izraza iz liste ponuđenih izraza  ___ ; ___ )\n___ = ___ ;\n___ = x;\nn++;\n\n p[ i + 1]\np [ i - 1]\n p [ i ]\n p [ k ]\n i ++\n i - -\n>= k\n > k",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      ">k i-- p[i] p[i-1] p[k]"
+    ]
+  },
+  {
+    "id": 52,
+    "pitanje": "U programskom jeziku C, date su sledeće deklaracije: int A[50], i, n;\nPotrebno je formirti vektor sa sledećim vrednostima:\n \t i=0 \t i=1 \t i=2 \t i=3 \t i=4 \t i=5 \t …  \t i=n-1\n \t 1 \t 2 \t 4 \t 7 \t 11 \t 16 \t … \t ???\nDopuniti programski kod kojim se formira ovaj vektor:\nA[0]=1;\nfor(i= ___ ; i ___ ; i++)\n\t ___= ___ ;",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "1 <n A[i] A[i-1]+i"
+    ]
+  },
+  {
+    "id": 53,
+    "pitanje": "U programskom jeziku C, deklarisane su i inicijalizovane promenljive:\nint x=40, y=50, z=60, *p1, *p2;\nOdredi koje će vrednosti imati promenljive x, y i z posle izvršenja sledećeg koda i upiši na odgovarajuću liniju:\np1 = &x;\np2 = p1;\ny = (*p2)+20;\nz = *p2; x = ? y = ? z = ?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "40 60 40"
+    ]
+  },
+  {
+    "id": 54,
+    "pitanje": "Dat je deo koda napisan na programskom jeziku C:\nint a[7]={10,25,30,15,40,77,45}, *pa, x, y;\npa=a+4;\nx=--(*pa)+5;\ny=*(--pa)+5;\nAnalizirati kod i odrediti vrednosti promenljivih h i y, kao i pokazivača pa, po izvršenju sve tri izvršne naredbe datog koda: x=? y=? pa=a+?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "44 20 3"
+    ]
+  },
+  {
+    "id": 55,
+    "pitanje": "Dat je deo koda napisan na programskom jeziku C:\nint a[7]={81,12,35,97,40,52,17}, *pa, x, y;\npa=a+3;\nx = *(pa-2)+1;\ny = (*pa-2)+1;\nAnalizirati kod i odrediti vrednosti promenljivih h i y, kao i pokazivača pa, po izvršenju sve tri izvršne naredbe datog koda: x = ? y = ? pa = a +?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "13 96 3"
+    ]
+  },
+  {
+    "id": 56,
+    "pitanje": "Data je definicija funkcije:\nvoid Transformisi(float *x, float *y, float z)\n{\nz++;\n*x=*x+z;\n(*y)++;\n}\nU glavnom programu su deklarisane promenljive i izvršen je poziv funkcije:\nfloat a=10, b=10, c=10;\nTransformisi(&a, &b, c);\nOdrediti koje vrednosti imaju promenljive a, b i c po izlasku iz funkcije i upisati ih na odgovarajuću liniju: a = ? b = ? c = ?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "21 11 10"
+    ]
+  },
+  {
+    "id": 57,
+    "pitanje": "Na programskom jeziku C deklarisan je i inicijalizovan string i dva pokazivača: \nchar s1[]=\"Short Message Service\", *s2, *s3;\nOdrediti i na predviđenu liniju upisati sadržaj označenih stringova po izvršenju sledećih naredbi:\ns2=strchr(s1,'M');\ns3=strrchr(s2,'S');\nstrncpy(s1+1,s2,1);\nstrcpy(s1+2,s3); s1 = ? s2 =? s3 =?",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "SMService ice Service"
+    ]
+  },
+  {
+    "id": 58,
+    "pitanje": "Sa jednestrani dati su dopunski parametri u funkciji printf , a sa drugestrane značenje tih parametara u programskom jeziku C. Na liniju ispred značenja uneti broj kojim je označen odgovarajući dopunski parametar:",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "# -> ispisuje se decimalna tačka u konverziji racionalnih brojeva koji nemaju razlomljeni deo",
+      "0 -> nula kod numeričkih podataka označava da će se prilikom ravnanja uz desnu ivicu broj dopunjavati nulama, a ne znakovima razmak",
+      "- -> označava da će se poravnavanje vršiti uz levu ivicu polja širine n znakova, dopunski znakovi razmaka dodaju se iza, a ne ispred podatka",
+      "+ -> označava da se ispred pozitivnog broja mora ispisati znak plus"
+    ]
+  },
+  {
+  "id": 59,
+  "pitanje": "Deklarisana je realna promenljiva float w=123.456;:\nSa jednestrane su dati različiti prikazi vrednosti premenljive dobijeni korišćenjem naredbi formatiranog izlaza koje su prikazane sa drugestrane. Pored svake naredbe, na predviđenu liniju upisati reni broj prikaza dobijenog izršavanjem te naredbe:",
+  "ponudjeni_odgovori": [],
+  "tacni_odgovori": [
+    "printf(\"%g\", w) -> 123.456",
+    "printf(\"%f\", w) -> 123.456000",
+    "printf(\"%.2f\", w) -> 1.234560e+002",
+    "printf(\"%e\", w) -> 123.46"
+  ]
+},
+  {
+    "id": 60,
+    "pitanje": "Sa jedne strane dati su matematički izrazi, a sa druge zapis izraza na programskom jeziku C. Na liniju ispred zapisa izraza uneti broj kojim je označen odgovarajući izraz:",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "y = √(x+10) / (a+|b|)  ->  y = sqrt(x+10) / (a+fabs(b))",
+      "y = √(x+10) / a + |b|  ->  y = sqrt(x+10) + 10 / a+fabs(b)",
+      "y = √(x+10) / (a+|b|)  ->  y = sqrt(x+10) / a+fabs(b)",
+      "y = √(x + 10/a) + |b|  ->  y = (sqrt(x)+10) / (a+fabs(b))"
+    ]
+  },
+  {
+  "id": 61,
+  "pitanje": "Dat je kod na programskom jeziku C:\nswitch(c){\n\tcase 'A': case 'a': printf(\"Pravougaonik\");\n\tcase 'B': case 'b': printf(\"Trougao\"); break;\n\tcase 'C': case 'c': printf(\"Krug\");\n\tdefault: printf(\"Duz\"); break;\n}\nSa jednestrane su date vrednosti promenljive c (skretnica), a sa drugestrane rezulat izvršenja koda za datu vrednost skretnice. Na liniju ispred vrednosti skretnice uneti redni pod kojim je naveden odgovarajući ekranski prikaz:",
+  "ponudjeni_odgovori": [
+    "Krug Duz",
+    "Pravougaonik Trougao Krug Duz",
+    "Krug",
+    "Trougao",
+    "Pravougaonik Trougao",
+    "Duz"
+  ],
+  "tacni_odgovori": [
+    "'b' -> Trougao",
+    "'K'-> Duz",
+    "'A' -> Pravougaonik Trougao",
+    "'c' -> Krug Duz"
+  ]
+},
+  {
+    "id": 62,
+    "pitanje": "Sa jednestrane su nabrojani različiti tipovi promenljivih, a sa druge su date deklaracije promenljivih u programskom jeziku C. Na liniju ispred deklaracije uneti redni broj pod kojim je naveden odgovarajući tip promenljive",
+    "ponudjeni_odgovori": [
+      "Jednodimenzionalni niz pokazivača na cele brojeve",
+      "Vektor celih brojeva",
+      "Pokazivač na ceo broj",
+      "Ceo broj",
+      "Greska u deklaraciji"
+    ],
+    "tacni_odgovori": [
+      "int *a; -> Pkazivac na ceo broj",
+      "int a[100]; -> Vektor celih brojeva",
+      "int a*[100]; -> Greska u deklaraciji",
+      "int *a[100]; -> Jednodimenzionalni niz pokazivaca na cele brojeve"
+    ]
+  },
+  {
+    "id": 63,
+    "pitanje": "U programskom jeziku C, deklarisan je pokazivač na ceo broj i funkcijom calloc dodeljen mu je prostor za smeštaj niza od n celih brojeva:\nint *a, n;\nscanf(\"%d\", &n);\na=(int*)calloc(n, sizeof(int));\n U jednoj koloni dati su izrazi, a u drugojopis njihovog značenja. Na liniju ispred svakog od izraza unesi broj kojim je označeno odgovarajuće objašnjenje:",
+    "ponudjeni_odgovori": [
+      "vrednost elementa na poslednjoj poziciji u nizu",
+      "adresa četvrtog elementa u nizu",
+      "adresa početnog elementa niza",
+      "vrednost elementa na predzadnjoj poziciji niza",
+      "vrednost elementa na početnoj poziciji u nizu",
+      "adresa petog elementa u nizu"
+    ],
+    "tacni_odgovori": [
+      "&a[0]; -> adresa početnog elementa niza",
+      "*(a+n-1); ->vrednost elementa na poslednjoj poziciji u nizu",
+      "a+4; -> adresa petog elementa u nizu",
+      "*a; -> vrednost elementa na početnoj poziciji u nizu"
+    ]
+  },
+  {
+    "id": 64,
+    "pitanje": "Naredbama programskog jezika C deklarisano je dvodimanzionalno polje realnih brojeva (matrica) i tri celobrojne promenljive:\nfloat mat[10][10]; int i, j, n;\ngde promenljiva n predstavlja dimenziju kvadratne matrice mat. \nSa jedne stane su date oznake elemenata matrice, a sa druge njihovo tumačenje. Na liniju ispred svake oznake uneti redni broj odgovarajućeg tumačenja:",
+    "ponudjeni_odgovori": [
+      "elemenat u j-toj vrsti i poslednjoj koloni",
+      "i-ta vrsta matrice",
+      "j-ta vrsta matrice",
+      "j-ta kolona matrice",
+      "elemenat u prvoj vrsti i j-toj koloni",
+      "greška u notaciji"
+    ],
+    "tacni_odgovori": [
+      "mat[j][n-1] -> elemenat u j-toj vrsti i poslednjoj koloni",
+      "mat[j] -> j-ta vrsta matrice",
+      "mat[0][j] -> elemenat u prvoj vrsti i j-toj koloni",
+      "mat[i] -> i-ta vrsta matrice"
+    ]
+  },
+  {
+    "id": 65,
+    "pitanje": "Sa jedne strane su navedene naredbe pozicioniranja u datoteci, a sa druge opisi efekata datih naredbi. Na liniju pored naredbe upisati redni broj pod kojim je naveden opis efekta naredbe:",
+    "ponudjeni_odgovori": [
+      "pozicioniranje na početak datoteke",
+      "pozicioniranje na kraj datoteke",
+      "određuje trenutnu poziciju u datoteci u vidu broja bajtpva od pocetka datoteke",
+      "nista od ponudjenog"
+    ],
+    "tacni_odgovori": [
+      "ftell(dat) -> određuje trenutnu poziciju u datoteci u vidu broja bajtpva od pocetka datoteke",
+      "fseek(dat, 0, SEEK_END) -> pozicioniranje na kraj datoteke",
+      "fseek(dat, 0, SEEK_SET) -> pozicioniranje na početak datoteke",
+      "rewind(dat) -> pozicioniranje na početak datoteke"
+    ]
+  },
+  {
+    "id": 66,
+    "pitanje": "Sa jedne  strani date su vrste konverzije, a sa drugetipovi podataka koji se koriste u funkciji za prikaz podataka printf u programskom jeziku C. Na liniju ispred tipa podataka. Unesi broj kojim je označena odgovarajuća konverzija:",
+    "ponudjeni_odgovori": [
+      "%d",
+      "%i",
+      "%s",
+      "%ld",
+      "%f",
+      "%e",
+      "%hd",
+      "%u"
+    ],
+    "tacni_odgovori": [
+      "short -> %hd",
+      "signed int (u dekadnom obliku) -> %d",
+      "long -> %ld",
+      "unsigned -> %u",
+      "signed int (dekadni, heksadekadni ili oktalni) -> %i"
+    ]
+  },
+  {
+    "id": 67,
+    "pitanje": "Sa jedne strane navedene su funkcije za čitanje i upis u tekst datoteku, a sa druge strane opis funkcije. Na liniju ispred opisa funkcije uneti redni broj pod kojim je navedena odgovarajuća funkcija:",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "fscanf -> formatirano učitavanje podataka iz datoteke",
+      "fgets -> učitavanje reda iz datoteke",
+      "fputs -> upis stringa u datoteku",
+      "fprintf -> formatirani upis podataka u datoteku ",
+      "fgetc -> učitavanje karaktera iz datoteke"
+    ]
+  },
+  {
+    "id": 68,
+    "pitanje": "Sa jedne strane su nabrojani neki od prelaznih znakova tj. escape sekvence, a sa druge strane dati su njihovi opisi. Na liniju ispred opisa upišite broj pod kojim je navedena odgovarajuća escape sekvenca:",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "\\n -> prelaz u novi red (new line)",
+      "\\t -> horizontalni tabulator (horizontal tab)",
+      "\\r vracanje na pocetak reda (carrage return)",
+      "\\b -> vracanje jednu kursorsku poziciju nazad (baclspace)"
+      ,"\\h -> nije escape sekvenca",
+      "\\a -> sistemski zvucnik(bell)"
+    ]
+  },
+  {
+    "id": 69,
+    "pitanje": "Sa jedne strane navedene su neke od funkcija biblioteke ctype.h, a sa druge su dati njihovi opisi. Ispred naziva svake od navedenih funkcija, upisati redni broj pod kojimje dat odgovarajući opis:",
+    "ponudjeni_odgovori": [
+      "Da li je c štampajući znak (uključujući i razmak)?",
+      "Da li je c veliko slovo?",
+      "Da li je c znak interpunkcije?",
+      "Da li je c upravljački znak?",
+      "Da li je c decimalna cifra?",
+      "Da li je c znak beli znak?",
+      "Da li je c slovo?",
+      "Da li je c heksa-decimalna cifra?"
+    ],
+    "tacni_odgovori": [
+      "isspace(c) -> Da li je c znak beli znak?",
+      "isdigit(c) -> Da li je c decimalna cifra?",
+      "isalpha(c) -> Da li je c slovo?",
+      "isupper(c) -> Da li je c veliko slovo?",
+      "iscntrl(c) -> Da li je c upravljački znak?",
+      "isprint(c) -> Da li je c štampajući znak (uključujući i razmak)?"
+    ]
+  },
+  {
+    "id": 70,
+    "pitanje": "Na programskom jeziku C deklarisane su promenljive:\nchar s1[]=\"Iwnt2CmyM8sagain\", *sn;\nSa jedne strane napisani su izrazi dodele vrednosti stringu sn, a sa druge strane ponuđene su vrednosti stringa sn. Na liniju napisati redni broj pod kojim je navedena vrednost stringa sn koja se dobija izvšenjem odgovarajućeg izraza:",
+    "ponudjeni_odgovori": [
+      "NULL",
+      "\"in\"",
+      "\"ain\"",
+      "\"gain\"",
+      "\"sagain\"",
+      "\"myM8sagain\""
+    ],
+    "tacni_odgovori": [
+      "sn=strrchr(s3,'a')-1; -> \"gain\"",
+      "sn=strchr(s3,'a')+1; -> \"gain\"",
+      "sn=strstr(s3,\"my\"); -> \"myM8sagain\"",
+      "sn=strstr(s3,\"T2\"); -> NULL"
+    ]
+  },
+{
+    "id": 71,
+    "pitanje": "Dati su tipovi promenljivih u programskom jeziku C#. Odrediti kako se naziva promenljiva koja je definisana unutar nekog metoda. Zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Globalna promenljiva",
+      "Statička promenljiva",
+      "Blokovska promenljiva",
+      "Lokalna promenljiva"
+    ],
+    "tacni_odgovori": [
+      "Lokalna promenljiva"
+    ]
+  },
+  {
+    "id": 72,
+    "pitanje": "Odrediti kakvi mogu biti članovi klase (polja i metode) u programskom jeziku C#. Zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Lokalni i globalni",
+      "Proceduralni i neproceduralni",
+      "Statički (klasni) i nestatički (objektni)",
+      "Spoljašnji i unutrašnji"
+    ],
+    "tacni_odgovori": [
+      "Statički (klasni) i nestatički (objektni)"
+    ]
+  },
+  {
+    "id": 73,
+    "pitanje": "Odrediti koja polja su zajednička i jedinstvena za sve kreirane objekte neke klase definisane u objektno orijentisanom programskom jeziku C#. Zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Javna",
+      "Privatna",
+      "Objektna",
+      "Instancna",
+      "Statička"
+    ],
+    "tacni_odgovori": [
+      "Statička"
+    ]
+  },
+  {
+    "id": 74,
+    "pitanje": "U programskom jeziku C# klasa može da sadrži statička i ne-statička (instancna) polja. Date su izjave koje se odnose na statička polja klase i među njih je umetnuta jedna izjava koja se odnosi na ne-statička (instancna) polja klase. \nZaokružiti broj ispred izjave koja se odnosi na ne-statička polja klase:",
+    "ponudjeni_odgovori": [
+      "Polje koje se može se koristiti bez konstruisanja ijednog objekta te klase",
+      "Polje koje ima istu vrednost za sve kreirane objekte neke klase",
+      "Polje čija se vrednost može razlikovati za svaki pojedinačni objekat neke klase",
+      "Polje koje se može koristiti unutar statičkih metoda klase, kao i unutar metodainstance"
+    ],
+    "tacni_odgovori": [
+      "Polje čija se vrednost može razlikovati za svaki pojedinačni objekat neke klase"
+    ]
+  },
+  {
+    "id": 75,
+    "pitanje": "Zaokružiti broj ispred iskaza koji predstavlja ispravan nastavak date tvrdnje:\nPri kreiranju objekata izvedene klase...",
+    "ponudjeni_odgovori": [
+      "izvršava se samo konstruktor izvedene klase",
+      "prvo se izvršava konstruktor roditeljske klase, ali samo ako je pozvan ključnom rečju base",
+      "obavezno se prvo izvršava konstruktor izvedene, a potom konstruktor roditeljske klase",
+      "obavezno se prvo izvršava konstruktor roditeljske, a potom konstruktor izvedene klase"
+    ],
+    "tacni_odgovori": [
+      "obavezno se prvo izvršava konstruktor roditeljske, a potom konstruktor izvedene klase"
+    ]
+  },
+  {
+    "id": 76,
+    "pitanje": "U programskom jeziku C# koristi se službena reč base. Proceniti koji od narednih iskaza koji definišu datu službenu reč NIJE tačan.",
+    "ponudjeni_odgovori": [
+      "Službena reč base može poslužiti za pozivanje konstruktora roditeljske klase",
+      "Službena reč base može poslužiti za pozivanje privatnih metoda roditeljske klase kojima se drugačije ne može pristupiti.",
+      "Službena reč base može poslužiti za pozivanje zaklonjenog metoda roditeljske klase",
+      "Službena reč base može poslužiti za pozivanje zaklonjenog polja roditeljske klase."
+    ],
+    "tacni_odgovori": [
+      "Službena reč base može poslužiti za pozivanje privatnih metoda roditeljske klase kojima se drugačije ne može pristupiti."
+    ]
+  },
+  {
+    "id": 77,
+    "pitanje": "Dat je kod programa u programskom jeziku C#:\nnamespace TestPrimer {\n\tclass Program\n\t{\n\t\tstatic void Main(string[] args)\n\t\t{\n\t\t\tConsole.WriteLine(fun(17));\n\t\t}\n\t\tpublic int fun(int n) { return n; }\n\t\tpublic void fun(int n){ Console.WriteLine(n); }\n\t}\n}\nAnalizirati kod i zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Program ima grešku, jer se ne može odrediti koju verziju preopterećenog metoda fun(…) treba pozvati.",
+      " Program ima grešku, jer je druga verzija preopterećenog metoda fun(…) definisana ali se nigde ne poziva.",
+      "Program se normalno izvršava i prikazuje 17 jedanput",
+      "Program se normalno izvršava i prikazuje 17 dvaput."
+    ],
+    "tacni_odgovori": [
+      "Program ima grešku, jer se ne može odrediti koju verziju preopterećenog metoda fun(…) treba pozvati."
+    ]
+  },
+  {
+    "id": 78,
+    "pitanje": "Dat je kod programa u programskom jeziku C# koji formira i štampa elemente niza a. Analizirati dati kod i proceniti šta će se dogoditi nakon njegovog izvršavanja.\nnamespace TestPrimer {\n\tclass Program {\n\t\tstatic void Main(string[] args){\n\t\t\tint[] a = new int[5];\n\t\t\tfor (int i = 0; i < a.Length; i++)\n\t\t\t\ta[i] = i;\n\t\t\tConsole.Write(a[i] + \" \"); \n\t\t} \n\t}\n}",
+    "ponudjeni_odgovori": [
+      "Program prikazuje brojeve 0 1 2 3 4 na ekranu.",
+      "Program ima grešku, jer će u poslednjoj naredbi Console.Write metoda Main pokušati pristup nepostojećem elementu a[5].",
+      "Program prikazuje broj 5 na ekranu.",
+      "Program ima grešku, jer promenljiva i u poslednjoj naredbi Console.Write u metoduMain neće imati definisanu vrednost."
+    ],
+    "tacni_odgovori": [
+      "Program ima grešku, jer će u poslednjoj naredbi Console.Write metoda Main pokušati pristup nepostojećem elementu a[5]."
+    ]
+  },
+  {
+    "id": 79,
+    "pitanje": "U programskom jeziku C# data je deklaracija niza:\n int k; \nint[ ] brojevi = {5, 12, 37, 7, 27, 33, 36};\nNa osnovu date deklaracije odrediti šta je rezultat poziva\nk=Arrays.BinarySearch(brojevi, 37);\nZaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "k=0, jer metod BinarySearch prvo izvrši sortiranje niza u opadajućem redosledu, paonda traži zadatu vrednost",
+      "metod BinarySearch baca izuzetak uvek kada je niz neuređen i program „puca“",
+      "k=2, jer se traženi elemenat nalazi na poziciji 2",
+      "k dobija neočekivanu vrednost jer niz mora biti sortiran u rastućem poretku pre poziva metode BinarySearch",
+      "k=6, jer metod BinarySearch prvo izvrši sortiranje niza u rastućem redosledu, pa ondatraži zadatu vrednost"
+    ],
+    "tacni_odgovori": [
+      "k dobija neočekivanu vrednost jer niz mora biti sortiran u rastućem poretku pre poziva metode BinarySearch"
+    ]
+  },
+  {
+    "id": 80,
+    "pitanje": "U programskom jeziku C# data je deklaracija jedne string i jedne celebrojne promenljive,kao i deo koda:\nstring str = \"Primer\";int\nbroj = 66;\nConsole.WriteLine(str + broj + 65);\nConsole.WriteLine(broj + 65 + str);\nAnalizirati kod i proceniti šta će se prikazati na ekranu nakon njegovog izvršenja. Zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Primer6665\n131Primer",
+      "Primer6665\n6665Primer",
+      "Primer131\n131Primer",
+      "PrimerBA\nBAPrimer"
+    ],
+    "tacni_odgovori": [
+      "Primer6665\n131Primer"
+    ]
+  },
+  {
+    "id": 81,
+    "pitanje": "Dat je kod u programskom jeziku C#, koji definiše rekurzivni metod. Analizirati kod i odrediti rezultat izvršavanja zadatog metoda.\npublic long fun(int n){\n\t return n * fun(n - 1);\n}\n Zaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Rezultat poziva fun(3) je 1.",
+      "Rezultat poziva fun(3) je 2.",
+      "Rezultat poziva fun(3) je 6.",
+      "Poziv fun(3) izaziva grešku jer proizvodi beskonačan lanac poziva istog metoda fun(…)."
+    ],
+    "tacni_odgovori": [
+      "Poziv fun(3) izaziva grešku jer proizvodi beskonačan lanac poziva istog metoda fun(…)."
+    ]
+  },
+  {
+    "id": 82,
+    "pitanje": "Dat je kod u programskom jeziku C#, koji definiše rekurzivni metod. Analizirati kod i odrediti rezultat koji će se prikazati na ekranu.\nnamespace TestPrimer {\n\tclass Program {\n\tstatic void Main(string[] args) {\n\t\t\tfun(2);\n\t\t}\n\tpublic static void fun(int n) {\n\t\twhile (n > 1) {\n\t\t\tConsole.Write((n - 1) + \" \");fun(n- 1);\n\t\t\t}\n\t\t \n\t}\n}\nZaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Program na ekranu ne prikazuje ništa",
+      "Program na ekranu prikazuje 1 2 3",
+      "Program na ekranu prikazuje 3 2 1.",
+      "Program na ekranu beskonačno prikazuje 1 1 1 1 1 ….",
+      "Program na ekranu beskonačno prikazuje 2 2 2 2 2 …."
+    ],
+    "tacni_odgovori": [
+      "Program na ekranu beskonačno prikazuje 1 1 1 1 1 …."
+    ]
+  },
+  {
+    "id": 83,
+    "pitanje": "U programskom jeziku C# dat je rekurzivni metod koji proverava da li je neki string palindrom. Da bi kod bio kompletiran potrebno je dopuniti treći red uslovom if naredbe.\npublic static bool palindrom(String s){\n\tif (s.Length <= 1) return true; //bazni slučaj\n\telse if (________) return false;\n\t else return palindrom(s.Substring(1, s.Length - 2));\n}",
+    "ponudjeni_odgovori": [
+      "s[0] != s[s.Length - 1]",
+      "s[0] != s[s.Length]",
+      "s[1] != s[s.Length - 1]",
+      "s[1] != s[s.Length]"
+    ],
+    "tacni_odgovori": [
+      "s[0] != s[s.Length - 1]"
+    ]
+  },
+  {
+    "id": 84,
+    "pitanje": "U programskom jeziku C# dat je rekurzivni metod koji proverava da li je neki string palindrom. Da bi kod bio kompletiran potrebno je dopuniti sedmi red.\npublic static bool Palindrom(String s){\n\treturn Palindrom(s, 0, s.Length - 1);\n}\npublic static bool Palindrom(String s, int levi, int desni){\n\tif (desni <= levi) return true; // bazni slucaj\n\t else if (s[levi] != s[desni]) return false;\n\t else return _______;\n}\nZaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "Palindrom(s)",
+      "Palindrom(s, levi, desni)",
+      "Palindrom(s, levi + 1, desni - 1)",
+      "Palindrom(s, levi + 1, desni)",
+      "Palindrom(s, levi, desni - 1)"
+    ],
+    "tacni_odgovori": [
+      "Palindrom(s, levi + 1, desni - 1)"
+    ]
+  },
+  {
+    "id": 85,
+    "pitanje": "U programskom jeziku C# dat je rekurzivni metod za binarno pretraživanje sortiranog celobrojnog niza. Da bi kod bio kompletiran potrebno je dopuniti deveti red  pomoću ponuđenog odgovora.\npublic static int TraziBroj(int[] niz, int broj) {\n\treturn TraziBroj(niz, broj, 0, niz.Length - 1);\n }\npublic static int TraziBroj(int[] niz,int broj,int levi,int desni)\n{\n\tif(levi > desni) return -1; // broj nije nadjen u nizu \n\tint sredina = (levi + desni) / 2;\n\tif(broj < niz[sredina]) return TraziBroj(niz, broj, levi,sredina-1);\n\telse if(broj > niz[sredina]) return _______ ;\n\t else return sredina;\n}\nZaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "TraziBroj(niz, broj, sredina + 1, levi)",
+      "TraziBroj(niz, broj, sredina - 1, levi)",
+      "TraziBroj(niz, broj, desni, sredina + 1)",
+      "TraziBroj(niz, broj, sredina + 1, desni)"
+    ],
+    "tacni_odgovori": [
+      "TraziBroj(niz, broj, sredina + 1, desni)"
+    ]
+  },
+  {
+    "id": 86,
+    "pitanje": "Dat je kod programa u programskom jeziku C#. Analizirati dati kod i proceniti njegovu tačnost. Zaokružiti broj ispred ponuđenog tačnog iskaza:\n namespace TestPrimer {\n\tclass Test {\n\t\tint x;\n\t\tpublic Test(string s){\n\t\t\tConsole.WriteLine(\"Klasa Test\");\n\t\t}\n\t\tstatic void Main(string[] args){\n\t\tTest t = null;\n\t\tConsole.WriteLine(t.x);\n\t\t}\n\t}\n}",
+    "ponudjeni_odgovori": [
+      "Program ima grešku jer promenljiva x nije inicijalizovana",
+      "Program ima grešku jer klasa Test nema podrazumevani konstruktor",
+      "Program ima grešku jer se u nekoj klasi ne može deklarisati promenljiva tipa te iste klase, kao što je to ovde slučaj sa promenljivom t.",
+      "Program ima grešku jer promenljiva t nije inicijalizovana i ima vrednost null umomentu kada se prikazuje polje t.x .",
+      "Program nema grešaka i normalno se izvršava, ne prikazujući ništa na ekranu."
+    ],
+    "tacni_odgovori": [
+      "Program ima grešku jer promenljiva t nije inicijalizovana i ima vrednost null umomentu kada se prikazuje polje t.x ."
+    ]
+  },
+  {
+    "id": 87,
+    "pitanje": "Data je definicija klase u programskom jeziku C#. Proceniti gde u definiciji klase(ispred koje metode) treba zameniti znakove ??? službenom rečju static.\npublic class Test {\n\tprivate int broj;\n\tpublic ??? int kvadrant(int n) { return n * n; }\n\t public ??? int getBroj() { return broj; }\n}\nZaokružiti broj ispred tačne izjave:",
+    "ponudjeni_odgovori": [
+      "Metoda kvadrant MORA da bude statička, dok metoda getBroj može i ne mora.",
+      "Obe metode moraju biti statičke.",
+      "Ni jedna od definisanih metoda nije statička",
+      "Metoda getBroj NE SME da bude statička, dok metoda kvadrant može i ne mora."
+    ],
+    "tacni_odgovori": [
+      "Metoda getBroj NE SME da bude statička, dok metoda kvadrant može i ne mora."
+    ]
+  },
+  {
+    "id": 88,
+    "pitanje": "Data je definicija klase u programskom jeziku C# i sastoji se od dva konstruktora, metodei polja x i y. U šestom redu napisati konstruktor kopije objekta klase Point. \npublic class Point {\n\tprivate double x, y;\n\tpublic Point() { x = 0; y = 0; }\n\t public void Set(double xx, double yy){ x=xx; y=yy; } \n\tpublic Point(Point p) {\n\t\t //Odgovor\n\t}\n}\nZaokružiti broj ispred očekivanog odgovora:",
+    "ponudjeni_odgovori": [
+      "this(p.x, p.y);",
+      "this(p);",
+      "Set(p);",
+      "Set(p.x, p.y);"
+    ],
+    "tacni_odgovori": [
+      "Set(p.x, p.y);"
+    ]
+  },
+  {
+    "id": 89,
+    "pitanje": "Dat je kod programa u programskom jeziku C# kojim su definisane dve klase: class Program koja sadrži Main(string[] args) metodu i class A. Analizirati dati kod i odrediti da li je kod ispravno napisan. Ponuđeni odgovori daju opis posledica izvršavanja ovog koda. Zaokružiti broj ispred tačnog iskaza.\n class Program {\n\tpublic static void Main(string[] args){\n\t\tA a1 = new A();\n\t\tA a2 = new A();\n\t\tConsole.WriteLine(a1.Equals(a2));\n\t}\n}\n class A {\n\tint x;\n\tpublic bool Equals(A a){\n\t\treturn this.x == a.x;\n\t}\n}",
+    "ponudjeni_odgovori": [
+      "Program ima grešku, jer se izrazom a1.Equals(a2) proverava jednakost objekata a1 i a2 različitog tipa od Object.",
+      "Program ima grešku, jer se jednakost objekata a1 i a2 tipa A proverava izrazom a1 == a2.",
+      "Program se izvršava bez greške i prikazuje se true na ekranu.",
+      "Program se izvršava bez greške i prikazuje se false na ekranu."
+    ],
+    "tacni_odgovori": [
+      "Program se izvršava bez greške i prikazuje se true na ekranu."
+    ]
+  },
+  {
+    "id": 90,
+    "pitanje": "Dat je kod programa u programskom jeziku C# kojim su definisane dve klase: class Program koja sadrži Main(string[] args) metodu i class A. Analizirati dati kod i odrediti da li je kod ispravno napisan. Ponuđeni odgovori daju opis posledica izvršavanja ovog koda. Zaokružiti broj ispred tačnog iskaza.\n",
+    "ponudjeni_odgovori": [
+      "Program ima grešku, jer se izrazom a1.equals(a2) proverava jednakost objekata a1 i a2 različitog tipa od Object.",
+      "Program ima grešku, jer se jednakost objekata a1 i a2 tipa A proverav izrazom a1 == a2.",
+      "Program se izvršava bez greške i prikazuje se true na ekranu.",
+      "Program se izvršava bez greške i prikazuje se false na ekranu"
+    ],
+    "tacni_odgovori": [
+      "Program se izvršava bez greške i prikazuje se false na ekranu"
+    ]
+  },
+  {
+    "id": 91,
+    "pitanje": "Dat je kod programa u programskom jeziku C# u kom su definisane tri klase: class  Program koja sadrži Main(string[] args) metodu, class A i class B. Analizirati dati kod i odrediti dali je kod ispravno napisan.\nZaokružiti broj ispred iskaza koji daje informaciju o tačnosti koda.\n class Program {\npublic static void Main(string[] args) { \n\tB b = new B(); \n\tb.Metod(5);\n\tConsole.WriteLine(\"b.i je \" + b.CitajI());\n}\n}\nclass A {\n\tint i;\n\tpublic int CitajI(){return i;}\n\tpublic void Metod(int i) { this.i = i;\n\t}\n}\nclass B : A {\n\tpublic void Metod(string s){\n\tConsole.WriteLine(s);\n\t}\n}",
+    "ponudjeni_odgovori": [
+      "Program ima grešku, jer je metod Metod(int i) nadjačan (predefinisan) sa različitim potpisom u klasi B.",
+      "Program ima grešku, jer se b.Metod(5) ne može pozvati pošto je metod Metod(int i) zaklonjen u klasi B.",
+      "Program ima grešku zbog b.i, jer je polje i nepristupačno iz klase B",
+      "Program nema greške, jer nasleđeni metod klase A, Metod(int i) nije nadjačan u klasi B,već je definisan preopterećen metod Metod(string s)."
+    ],
+    "tacni_odgovori": [
+      "Program nema greške, jer nasleđeni metod klase A, Metod(int i) nije nadjačan u klasi B,već je definisan preopterećen metod Metod(string s)."
+    ]
+  },
+  {
+    "id": 92,
+    "pitanje": "Dat je deo koda koji je napisan na C# programskom jeziku. Analizirati kod i odrediti štaće se prikazati na izlazu.\ntry{\n\tint x = 0;\n\t int y = 5 / x;\n}\ncatch (Exception e)\n{\n\tConsole.WriteLine(\"Exception\");\n}\ncatch (ArithmeticException ae)\n{\n\tConsole.WriteLine(\" Arithmetic Exception\");\n}\nConsole.WriteLine(\"finished\");\nZaokruži broj ispred tačnog odgovora:",
+    "ponudjeni_odgovori": [
+      "Prikazuje se tekst: finished",
+      "Prikazuje se tekst: Exception",
+      "Ništa. Dešava se greška prilikom kompajliranja",
+      "Prikazuje se tekst: Arithmetic Exception"
+    ],
+    "tacni_odgovori": [
+      "Ništa. Dešava se greška prilikom kompajliranja"
+    ]
+  },
+  {
+    "id": 93,
+    "pitanje": "Zaokružiti broj ispred iskaza koji predstavlja ispravan nastavak date rečenice:\nAko try-catch naredba ima više catch blokova u kojima “hvatamo“ izuzetak osnovne Exception klase, zajedno sa izuzecima drugih klasa izvedenih iz klase Exceptions...",
+    "ponudjeni_odgovori": [
+      "onda se izuzetak osnovne Exception klase može „hvatati“ u bilo kom catch bloku (redosled nije bitan, bitno je da se navedu sve moguće greške)",
+      "onda se izuzetak osnovne Exception klase mora „hvatati“ u poslednjem catch bloku",
+      "onda se izuzetak osnovne Exception klase mora „hvatati“ u prvom catch bloku",
+      "snovna Exception klasa se ne kombinuje u istoj naredbi sa klasama izvedenim iz nje jer ih osnavna klasa „maskira“"
+    ],
+    "tacni_odgovori": [
+      "onda se izuzetak osnovne Exception klase mora „hvatati“ u poslednjem catch bloku"
+    ]
+  },
+  {
+    "id": 94,
+    "pitanje": "Dati su izkazi koji se odnose na pravila pisanja try-catch-finally blokova za rukovanje izuzetima. Zaokružiti brojeve ispred iskaza koji su tačni",
+    "ponudjeni_odgovori": [
+      "Blok try mora imati bar jedan catch blok",
+      "Blok try može imati više catch blokova",
+      "Ako blok try ima više catch blokova, izuzetak osnovne Exception klase mora se hvatatiu prvom catch bloku",
+      "Ako blok try ima više catch blokova, bitan je redosled njihovog pisanja",
+      "Blok try mora imati bar jedan finally blok",
+      "Blok try ne sme da ima više catch blokova"
+    ],
+    "tacni_odgovori": [
+      "Blok try mora imati bar jedan catch blok",
+      "Blok try može imati više catch blokova",
+      "Ako blok try ima više catch blokova, bitan je redosled njihovog pisanja"
+    ]
+  },
+  {
+    "id": 95,
+    "pitanje": "Da bi nasleđeni metod mogao da se redefiniše i time izmeni njegova funkcionalnost u klasama naslednicama, u roditeljskoj klasi ispred oznake povratnog tipa metoda navodi se neka od ponuđenih ključnih reči. Zaokružiti brojeve ispred ključnih reči koje omogućavaju redefinisanje definisanog metoda kroz lanac nasleđivanja:",
+    "ponudjeni_odgovori": [
+      "new",
+      "virtual",
+      "sealed",
+      "override",
+      "abstract",
+      "base"
+    ],
+    "tacni_odgovori": [
+      "virtual",
+      "override",
+      "abstract"
+    ]
+  },
+  {
+    "id": 96,
+    "pitanje": "Data je naredba koda u programskom jeziku C# koja predstavlja deklaraciju niza. Proceniti koje od dole navedenih deklaracija su tačne. Zaokružiti brojeve ispred očekivanih odgovora:",
+    "ponudjeni_odgovori": [
+      "int niz = new int(30);",
+      "double[ ] niz = new double[30];",
+      "int[ ] niz = { 3, 4, 3, 2 };",
+      "char[ ] niz = new char[ ];",
+      "char[ ] niz = new char { 'a', 'b', 'c', 'd' };",
+      "char[ ] niz = new char[ ] { 'a', 'b' };"
+    ],
+    "tacni_odgovori": [
+      "double[ ] niz = new double[30];",
+      "int[ ] niz = { 3, 4, 3, 2 };",
+      "char[ ] niz = new char[ ] { 'a', 'b' };"
+    ]
+  },
+  {
+    "id": 97,
+    "pitanje": "Dat je kod na C#-u kojim su kreirane tri klase u lancu nasleđivanja. Imajući u vidu klasifikatore pristupa poljima klasa, zaokružiti brojeve ispred polja koja će biti vidljiva unutar klase Sin:\npublic class Deda { \n\tprivate double penzija;\n\tprotected string adresa; \n\tpublic string ime;\n} \npublic class Otac: Deda {\n\tprivate double plata; \n\tprotected string struka;\n}\npublic class Sin: Deda {\n\tpublic int razred;\n}",
+    "ponudjeni_odgovori": [
+      "penzija",
+      "adresa",
+      "ime",
+      "plata",
+      "struka",
+      "razred"
+    ],
+    "tacni_odgovori": [
+      "adresa",
+      "ime",
+      "adresa"
+    ]
+  },
+  {
+    "id": 98,
+    "pitanje": "Dat je kod na C#-u kojim su kreirane tri klase u lancu nasleđivanja. Unutar svake klase deklarisan je po jedan private, public i protected atribut. U metodi Main() klase Program kreiran je objekat s klase Sin (Sin s = new Sin();) Zaokružiti brojeve ispred polja koja će biti vidljiva u kreiranom objektu s klase Sin:\n public class Deda {\n\tprivate double penzija;\n\tprotected string adresa;  public\n\tstring ime;\n}\n public class Otac: Deda { \n\t private double plata; \n\t protected string firma;\n\t public string struka; \n} \npublic class Sin: Otac { \n\t private double prosek;\n\t protected int razred;\n\t public string skola;\n}",
+    "ponudjeni_odgovori": [
+      "penzija",
+      "adresa",
+      "ime",
+      "plata",
+      "struka",
+      "firma",
+      "prosek",
+      "razred",
+      "skola"
+    ],
+    "tacni_odgovori": [
+      "ime",
+      "struka",
+      "skola"
+    ]
+  },
+  {
+    "id": 99,
+    "pitanje": "Data je definicija klase u programskom jeziku C# i sastoji se od dva konstruktora, metode i polja x i y. U petom redu definisan je konstruktor sa parametrima koji formira tačku sa koordinatama x i y. Zaokružiti naredbe kojima se može dopuniti definicija konstruktora.\npublic class Point {\n\tprivate double x, y;\n\tpublic Point() { x = 0; y = 0; }\n\t public void set(double xx, double yy) { x = xx; y = yy; }\n\t public Point(double x, double y) { ____  ;}\n}\n Zaokružiti brojeve ispred tačnih odgovora:",
+    "ponudjeni_odgovori": [
+      "this.x=x; this.y=y;",
+      "x=x; y=y;",
+      "set(x,y);",
+      "set(this.x,this.y);",
+      "x=this.x; y=this.y;"
+    ],
+    "tacni_odgovori": [
+      "this.x=x; this.y=y;",
+      "set(x,y);"
+    ]
+  },
+  {
+    "id": 100,
+    "pitanje": "Tačni načini sabiranja matrice",
+    "ponudjeni_odgovori": [
+      "int sum = 0;\n for (int i = 0; i < b.Length; i++)\n\tfor (int j = 0; j < b[i].Length; j++)\n\t\tsum3 += b[i][j];",
+      "int sum = 0;\nforeach (int x in a) sum1 += x;",
+      "int sum = 0;\nfor (int i = 0; i < a.GetLength(0); i++)\n\tor(int j=0; j<a.GetLength(1); j++)\n\t\tsum2 += a[i,j];",
+      "int sum = 0;\nforeach (int[] vrsta in b)\n\t foreach (int el in vrsta)sum4 += el;"
+    ],
+    "tacni_odgovori": [
+      "int sum = 0;\nforeach (int x in a) sum1 += x;",
+      "int sum = 0;\nfor (int i = 0; i < a.GetLength(0); i++)\n\tor(int j=0; j<a.GetLength(1); j++)\n\t\tsum2 += a[i,j];"
+    ]
+  },
+  {
+    "id": 101,
+    "pitanje": "Date su naredbe u programskom jeziku C# koje definišu zaglavlje metode Print() sa promenljivim brojem parametara. Odrediti koji od ponuđenih odgovora su ispravni. Zaokružiti brojeve ispred očekivanih odgovora:",
+    "ponudjeni_odgovori": [
+      "public void Print(params string[] niska, params double[] broj)",
+      "public void Print(params double[] broj, string niska)",
+      "public void params Print(double d1, double d2",
+      "public void Print(params double[] broj)",
+      "public void Print(int n, params double[] broj)"
+    ],
+    "tacni_odgovori": [
+      "public void Print(params double[] broj)",
+      "public void Print(int n, params double[] broj)"
+    ]
+  },
+  {
+    "id": 102,
+    "pitanje": "Data je definicija klase u programskom jeziku C# i sastoji se od dva konstruktora, jedne metode i polja x. U definiciji se koristi službena reč this. Analizirati dati kod iproceniti tačnost sledećih iskaza. Zaokružiti brojeve ispred tačnih iskaza:\nclass TestPrimer {\n\tpublic double x;\n\tpublic TestPrimer(double x){\n\t\tthis.fun();\n\t\tthis.x = x;\n\t}\n\tpublic TestPrimer(){\n\t\tConsole.WriteLine(\"Podrazumevani konstruktor\");\n\t\tthis(23);\n\t}\n\tpublic void Fun(){\n\t\tConsole.WriteLine(\"Poziv metoda fun()\");\n\t}\n}",
+    "ponudjeni_odgovori": [
+      "this.Fun() u konstruktoru TestPrimer(double x) može se pojednostaviti i zameniti samo sa Fun().",
+      "this.x u konstruktoru TestPrimer(double x) može se pojednostaviti i zameniti samo sa x",
+      "poziv konstruktora this(23) unutar drugog konstruktora TestPrimer() je prvo šta se izvršava i mora se pisati odmah posle deklaracije public TestPrimer():this(23)",
+      "this(23) u konstruktoru Test() mora se zameniti sa preciznijim izrazom this(23.0)."
+    ],
+    "tacni_odgovori": [
+      "this.Fun() u konstruktoru TestPrimer(double x) može se pojednostaviti i zameniti samo sa Fun().",
+      "poziv konstruktora this(23) unutar drugog konstruktora TestPrimer() je prvo šta se izvršava i mora se pisati odmah posle deklaracije public TestPrimer():this(23)"
+    ]
+  },
+  {
+    "id": 103,
+    "pitanje": "Dati su iskazi koji u programskom jeziku C# definišu konstruktor. \nZaokružiti brojeve ispred očekivanih odgovora:",
+    "ponudjeni_odgovori": [
+      "Podrazumevani konstruktor bez parametara se uvek automatski dodaje klasi",
+      "Podrazumevani konstruktor bez parametara se klasi automatski dodaje ukoliko u njoj nije eksplicitno definisan nijedan konstruktor.",
+      "U klasi se mora eksplicitno definisati bar jedan konstruktor.",
+      "Konstruktori nemaju tip rezultata, čak ni void."
+    ],
+    "tacni_odgovori": [
+      "Podrazumevani konstruktor bez parametara se klasi automatski dodaje ukoliko u njoj nije eksplicitno definisan nijedan konstruktor.",
+      "Konstruktori nemaju tip rezultata, čak ni void."
+    ]
+  },
+  {
+    "id": 104,
+    "pitanje": "Zaokružiti brojeve ispred navedenih članova klase koji se ni pod kojim uslovima NE nasleđuju sa roditeljske klase na izvedenu klasu:",
+    "ponudjeni_odgovori": [
+      "Readonly svojstva",
+      "Zaštićeni članovi klasa",
+      "Svojstva (property)",
+      "Privatni članovi klasa",
+      "Konstruktor klase"
+    ],
+    "tacni_odgovori": [
+      "Privatni članovi klasa",
+      "Konstruktor klase"
+    ]
+  },
+  {
+    "id": 105,
+    "pitanje": "Analizirati kod datog programa i odrediti koji od datih iskaza su tacni. Zaokruziti brojeve ispred ocekivanih odgovora:\nnamespace TestPrimer {\n\tclass Program {\n\t\tstatic void Main(string[] args)\n\t\t{\n\t\t\tObject a = new Klasa();\n\t\t\tObject obj = new Object();\n\t\t\tConsole.WriteLine(a);\n\t\t\tConsole.WriteLine(obj);\n\t\t}\n\t}\n}\n\nclass Klasa{\n\tint x;\n\tpublic override string ToString() { return \"x u A je \" + x; }\n}",
+    "ponudjeni_odgovori": [
+      "Program ima grešku, jer naredbu Console.WriteLine(a) treba zameniti naredbom Console.WriteLine(a.ToString()).",
+      "Prilikom izvršavanja naredbe Console.WriteLine(a), program poziva se metod ToString() nasleđen iz klase Object.",
+      "Prilikom izvršavanja naredbe Console.WriteLine(a), program poziva metod ToString()iz klase A.",
+      "Prilikom izvršavanja naredbe Console.WriteLine(obj), program poziva metod ToString() iz klase Object."
+    ],
+    "tacni_odgovori": [
+      "Prilikom izvršavanja naredbe Console.WriteLine(a), program poziva metod ToString()iz klase A.",
+      "Prilikom izvršavanja naredbe Console.WriteLine(obj), program poziva metod ToString() iz klase Object."
+    ]
+  },
+  {
+    "id": 106,
+    "pitanje": "Analizirati date klase i proceniti koji od ponudjenih iskaza su tacni. Zaokruziti brojeve ispred ocekivanih odgovora:\nnamespace TestPrimer {\n\tclass Program {\n\t\tstatic void Main(string[] args) {\n\t\t\tKlasaB b = new KlasaB();\n\t\t\tb.Print();\n\t\t}\n\t}\n\n\tclass KlasaA {\n\t\tstring s;\n\t\tpublic KlasaA(string s) { this.s = s; }\n\t\tpublic void Print() { Console.WriteLine(this.s); }\n\t}\n\n\tclass KlasaB : KlasaA { }\n}",
+    "ponudjeni_odgovori": [
+      "Program ima grešku, jer KlasaB nema podrazumevani konstruktor KlasaB().",
+      "Program ima grešku jer KlasaB ima podrazumevani konstruktor, dok roditeljska KlasaA nema takav konstruktor. Program bi radio bez greške ukoliko bi se uklonio konstruktor sa parametrima iz KlasaA.",
+      "Program ima grešku koja se može otkloniti ukoliko bi se u KlasaA eksplicitno dodao konstruktor bez parametara KlasaA().",
+      "a grešku, izvršava se, ali se na konzoli ništa ne ispisuje jer je polje s dobilo podrazumevanu vrednost String.Empty"
+    ],
+    "tacni_odgovori": [
+      "Program ima grešku jer KlasaB ima podrazumevani konstruktor, dok roditeljska KlasaA nema takav konstruktor. Program bi radio bez greške ukoliko bi se uklonio konstruktor sa parametrima iz KlasaA.",
+      "Program ima grešku koja se može otkloniti ukoliko bi se u KlasaA eksplicitno dodao konstruktor bez parametara KlasaA()."
+    ]
+  },
+  {
+    "id": 107,
+    "pitanje": "U klasi Figura dat je podrazumevani (deafult) konstruktor i konstruktor sa 4 parametra:\npublic Figura() {...}\npublic Figura(string ime, string boja, int pozX, int pozY) {...}\nZaokružiti brojeve ispred ispravno napisanih naredbi kreiranja objekata klase Figura:",
+    "ponudjeni_odgovori": [
+      "Figura f = Figura(\"lovac\", \"beli\", 7, 3);",
+      "Figura f = new Figura(\"beli\", \"lovac\", 7, 3);",
+      "Figura f = new Figura();",
+      "Figura f = new Figura(\"lovac\", 3, 7, \"beli\");",
+      "Figura f = new Figura(\"lovac\", \"beli\", 3, 7);",
+      "Figura f = new Figura(\"lovac\", \"beli\", 3);"
+    ],
+    "tacni_odgovori": [
+      "Figura f = new Figura(\"beli\", \"lovac\", 7, 3);",
+      "Figura f = new Figura();",
+      "Figura f = new Figura(\"lovac\", \"beli\", 3, 7);"
+    ]
+  },
+  {
+    "id": 108,
+    "pitanje": "Date su započete izjave koje se odnose na delove koda za obradu izuzetaka. \nDovršiti započete rečenice:\nNaredbe koje se izvršavaju u slučaju nastanka greške, stavljaju se unutar bloka _____\nNaredbe koje se izvršavaju i ako se desi i ako se ne desi greška, stavljaju se unutar bloka _____ Naredbe koje mogu uzazvati grešku stavnjaju se unutar bloka _____.",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "catch finally try"
+    ]
+  },
+  {
+    "id": 109,
+    "pitanje": "Na programskom jeziku C# definisane su dve klase:\npublic class Racun {\n\tpublic virtual int Uvecaj() { return 10; }\n}\npublic class Dinarski: Racun {\n\tpublic override int Uvecaj() { return 20 * base.Uvecaj(); }\n}\npublic class Devizni : Dinarski {\n\tpublic override int Uvecaj() { return 50 + base.Uvecaj(); }\n}\n\nUnutar funkcije Main, kreirana su tri objekta ovih klasa na sledeci nacin:\nRacun r = new Racun();\nRacun rDin = new Dinarski();\nRacun rDev = new Devizni();\n\nAnalizirati kod i na predvidjene linije upisati sta metod Uvecaj() vraca pri pozivu iz navedenih objekata:\n r.Uvecaj(); _____\n rDin.Uvecaj(); _____\n rDev.Uvecaj(); _____",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "10 200 250"
+    ]
+  },
+  {
+    "id": 110,
+    "pitanje": "Na programskom jeziku C# definisane su dve klase:\npublic class Racun {\n\tpublic virtual int Uvecaj() { return 10; }\n}\npublic class Dinarski: Racun {\n\tpublic override int Uvecaj() { return 20 * base.Uvecaj(); }\n}\npublic class Devizni : Racun {\n\tpublic override int Uvecaj() { return 50 + base.Uvecaj(); }\n}\n\nUnutar funkcije Main, kreirana su tri objekta ovih klasa na sledeci nacin:\nRacun r = new Racun();\nRacun rDin = new Dinarski();\nRacun rDev = new Devizni();\n\nAnalizirati kod i na predvidjene linije upisati sta metod Uvecaj() vraca pri pozivu iz navedenih objekata:\n r.Uvecaj(); _____\n rDin.Uvecaj(); _____\n rDev.Uvecaj(); _____",
+    "ponudjeni_odgovori": [
+      
+    ],
+    "tacni_odgovori": [
+      "10 200 60"
+    ]
+  },
+  {
+    "id": 111,
+    "pitanje": "Na programskom jeziku C# definisane su dve klase:\npublic class KlasaA {\n\tpublic virtual int Metod() { return 10; } }\npublic class KlasaB : KlasaA {\n\tpublic override int Metod() { return 20; } }\npublic class KlasaC : KlasaB {\n\tpublic new int Metod() { return 30; } }\nKreirani su objekti ovih klasa i iz njih pozvana metoda Metod(). Na predviđene linije upisati šta metod Metod() vraća pri pozivu iz navedenih objekata:\nKlasaA a = new KlasaA(); a.Metod() _____\nKlasaB b = new KlasaВ(); b.Metod() _____\n KlasaA bb = new KlasaB();bb.Metod(); _____\n KlasaC c = new KlasaC(); c.Metod() _____ \nKlasaB cc = new KlasaC(); cc.Metod() _____\nKlasaA ccc = new KlasaC(); ccc.Metod() _____",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "10 20 20 30 20 20"
+    ]
+  },
+  {
+    "id": 112,
+    "pitanje": "Na programskom jeziku C# definisane su dve klase:\npublic class Roditelj {\n\tpublic virtual void Poruka1(){ Console.WriteLine(\"R1\"); }\n\tpublic void Poruka2(){ Console.WriteLine(\"R2\"); }\n}\npublic class Dete: Roditelj {\n\tpublic override void Poruka1(){ Console.WriteLine(\"D1\"); }\n\tpublic new void Poruka2(){ Console.WriteLine(\"D2\"); }\n}\n\nUnutar funkcije Main kreirana su dva objekta ovih klasa na sledeci nacin:\nDete x = new Dete();\nRoditelj y = new Dete();\n\nProceniti efekat izvrsenja navedenih poziva i na predvidjene linije upisati sta ce se videti na standardnom izlazu izvrsenjem pozvanih metoda:\nx.Poruka1();\nx.Poruka2();\ny.Poruka1();\ny.Poruka2();",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "D1 D2 D1 R2"
+    ]
+  },
+  {
+    "id": 113,
+    "pitanje": "Sa jedne strane date su ključne reči koje određuju tipove klasa, a sa druge su opisi klasa. Na liniju ispred opisa upisati redni broj pod kojim je naveden odgovarajući tip klase:",
+    "ponudjeni_odgovori": [
+      "Klasa koja se prostire u više fajlova",
+      "Klasa sadrži samo deklaracije metoda, ali ne i definiciju (telo) metode",
+      "Klasa koja se ne može instancirati",
+      "Klasa iz koje se ne može nasleđivati"
+    ],
+    "tacni_odgovori": [
+      "abstract -> Klasa koja se ne može instancirati",
+      "sealed -> Klasa iz koje se ne može nasleđivati",
+      "partial -> Klasa koja se prostire u više fajlova",
+      "interface -> Klasa sadrži samo deklaracije metoda, ali ne i definiciju (telo) metode"
+    ]
+  },
+  {
+    "id": 114,
+    "pitanje": "Sa jedne strane su navedene su oblasti vidljivosti pojedinih elemenata klase, a sa druge strane klasifikatori pristupa kojima se vrši kontrola oblasti vidljivosti. Na liniju ispred opisa oblasti vidljivosti uneti redni broj pod kojim je naveden odgovarajući klasifikator pristupa:",
+    "ponudjeni_odgovori": [
+      "vidljiv unutar klase u kojoj je definisan, kao i unutar izvedenih klasa",
+      "vidljiv samo unutar klase u kojoj je definisan",
+      "vidljiv unutar projekta u kome je definisan",
+      "vidljiv i van svoje klase u kojoj je definisan"
+    ],
+    "tacni_odgovori": [
+      "pruvate -> vidljiv samo unutar klase u kojoj je definisan",
+      "public -> vidljiv i van svoje klase u kojoj je definisan",
+      "protedted -> vidljiv unutar klase u kojoj je definisan, kao i unutar izvedenih klasa",
+      "internal -> vidljiv unutar projekta u kome je definisan"
+    ]
+  },
+  {
+    "id": 115,
+    "pitanje": "Sa leve strane su navedeni delovi/elementi klase, a sa desne strane uloge pojedinih klasnih elemenata. Na liniju ispred opisa uloge uneti redni broj pod kojim je naveden odgovarajući elemenat klase:",
+    "ponudjeni_odgovori": [
+      "Opis funkcionalnosti objekata klase",
+      "Kontrola pristupa poljima klase",
+      "Opis osobina objekata klase",
+      "Kreiranje objekata klase",
+      "Uništavanje objekata klase"
+    ],
+    "tacni_odgovori": [
+      "polje (atribut) -> Opis osobina objekata klase",
+      "destruktor -> Uništavanje objekata klase",
+      "Konstruktor -> Kreiranje objekata klase",
+      "metod -> Opis funkcionalnosti objekata klase",
+      "svojsvo / prpoerty -> Kontrola pristupa poljima klase"
+    ]
+  },
+  {
+    "id": 161,
+    "pitanje": "Zaokružiti broj ispred iskaza koji tačno definiše pojam veb sajta:",
+    "ponudjeni_odgovori": [
+      "skup protokola za otpremanje i preuzimanje podataka sa interneta, kao i protokoli za komunikaciju na internetu ",
+      "sskup veb-stranica koje mogu da sadrže tekst, slike, video snimke i drugi multimedijalni sadržaj sastavljen u jednu celinu",
+      "veb sajt čini internet pregledač - program koji se koristi za čitanje hipertekst dokumenata",
+      "internet servis (www) koji omogućava korisnicima razmenu dokumenata koja se sastoje od teksta, slika i multimedijalnih komponenti"
+    ],
+    "tacni_odgovori": [
+      "skup veb-stranica koje mogu da sadrže tekst, slike, video snimke i drugi multimedijalni sadržaj sastavljen u jednu celinu"
+    ]
+  },
+  {
+    "id": 162,
+    "pitanje": "Osnovni protokol koji koristi veb server je:",
+    "ponudjeni_odgovori": [
+      "SMTP",
+      "HTTP",
+      "HTML",
+      "WWW"
+    ],
+    "tacni_odgovori": [
+      "HTTP"
+    ]
+  },
+  {
+    "id": 163,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Koja je osnovna uloga CSS-a (Cascading Style Sheet): :",
+    "ponudjeni_odgovori": [
+      "Definiše strukturu i sadržaj stranice",
+      "Definiše konkretan izgled elemenata stranice",
+      "Definiše kojim jezikom veb server izvršava dinamičku veb stranicu",
+      "Definiše protokol za pristup određenoj veb stranici"
+    ],
+    "tacni_odgovori": [
+      "Definiše konkretan izgled elemenata stranice"
+    ]
+  },
+  {
+    "id": 164,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Unutar HTML stranice, CSS pravila se kreiraju navođenjem selektora elementa, svojstava i vrednosti. Kako se definišu selektori HTML elementa:",
+    "ponudjeni_odgovori": [
+      "Selektori se definišu isključivo na osnovu imena HTML element",
+      "Selektori se definišu na osnovu imena elementa, naziva klase ili identifikatora elementa ",
+      "Selektori se definišu na osnovu atributa svakog HTML elementa",
+      "Selektori se definišu korišćenjem ključne reči selector i atributa"
+    ],
+    "tacni_odgovori": [
+      "Selektori se definišu na osnovu imena elementa, naziva klase ili identifikatora elementa"
+    ]
+  },
+  {
+    "id": 165,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Definisan je stil elementa u okviru koga se nalazi pozadinska slika. Koju vrednost svojstvo background-repeat treba da ima ukoliko slika ne treba da se ponavlja u okviru elementa: ",
+    "ponudjeni_odgovori": [
+      "background-repeat: fixed;",
+      "background-repeat: null;",
+      "background-repeat: no-repeat; ",
+      "background-repeat: repeat-x;"
+    ],
+    "tacni_odgovori": [
+      "background-repeat: no-repeat; "
+    ]
+  },
+  {
+    "id": 166,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Selektorom a:visited omogućava se stilizovanje:",
+    "ponudjeni_odgovori": [
+      "aktivnog linka",
+      "posecenog linka",
+      "linka kada se preko njega redje misem",
+      "elemenata sa nayivom klase : a"
+    ],
+    "tacni_odgovori": [
+      "posecenog linka"
+    ]
+  },
+  {
+    "id": 167,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Selektorom a:visited omogućava se stilizovanje:",
+    "ponudjeni_odgovori": [
+      "Svojstvo overlap",
+      "Svojstvo layer",
+      "Svojstvo z-index",
+      "Ne postoji resenja za podsticanje slojevitosti elementa HMTL strane"
+    ],
+    "tacni_odgovori": [
+      "Svojstvo z-index"
+    ]
+  },
+  {
+    "id": 168,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora.\nAnalazirati sledeći HTML kod i odabrati koja od ponuđenih opcija opisuje rezultat prikaza HTML koda:\n<b><i> Maturski ispit </i></b> ",
+    "ponudjeni_odgovori": [
+      "Tekst će biti samo podebljan",
+      "Tekst će biti samo iskošen",
+      "Tekst će biti ispisan podebljano i iskošeno",
+      "Neće se primeniti nikakav efekat na tekst"
+    ],
+    "tacni_odgovori": [
+      "Tekst će biti ispisan podebljano i iskošeno"
+    ]
+  },
+  {
+    "id": 169,
+    "pitanje": "Zaokružiti broj ispred linije koda kojom se u HTML stranicu uključuje eksterna CSS datoteka style.css sa ciljem definisanja izgleda elemenata date stranice:",
+    "ponudjeni_odgovori": [
+      "<style type=”text/css”>....</style>",
+      "<link rel=”stylesheet” type=”text/css” href=”style.css”/>",
+      "<body style=”background-color:red;”>...</body>",
+      "<a href=\"style.css\">CSS датотека</a> "
+    ],
+    "tacni_odgovori": [
+      "<link rel=”stylesheet” type=”text/css” href=”style.css”/>"
+    ]
+  },
+  {
+    "id": 170,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Koji je od navedenih načina za uključivanje CSS stila najpogodniji za stilizovanje, a posebno za kasnije održavanje i ažuriranje HTML stranice:",
+    "ponudjeni_odgovori": [
+      "Uvežena eksterna CSS datoteka preko hiperveze u zaglavlju HTML veb stranice - External Style Sheet ",
+      "Definisan interni CSS stil u okviru head sekcije <style type=”text/css”>...</style> - Internal Style Sheet ",
+      "Definisan stil u okviru elementa HTML strane - Inline style ",
+      "Ne postoji rešenje za uključivanje CSS stila u stilizovanje HTML stranice"
+    ],
+    "tacni_odgovori": [
+      "Uvežena eksterna CSS datoteka preko hiperveze u zaglavlju HTML veb stranice - External Style Sheet "
+    ]
+  },
+  {
+    "id": 171,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Definisan je HTML element:\n <div id=”container”> Maturski ispit - EIT</div>\nKoje CSS pravilo definiše stil za dati element:",
+    "ponudjeni_odgovori": [
+      "container {font-size: 1.5em;}",
+      "#container {font-size: 1.5em;}",
+      ".container {font-size: 1.5em;}",
+      "selector container {font-size: 1.5em;}"
+    ],
+    "tacni_odgovori": [
+      "#container {font-size: 1.5em;}"
+    ]
+  },
+  {
+    "id": 172,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Ukoliko je stil jednog DIV elementa definisan sa tri klase blue, black i top, zaokružiti liniju koda kojom je element ispravno definisan u okviru HTML strane:",
+    "ponudjeni_odgovori": [
+      "<div id=”blue black top”>Maturski ispit -EIT</div>",
+      "<div id=”blue” class=”black” class=”top”>Maturski ispit -EIT</div>",
+      "<div class=”blue” class=”black” class=”top”>Maturski ispit - EIT</div>",
+      "<div class=”blue black top”>Maturski ispit -EIT</div>"
+    ],
+    "tacni_odgovori": [
+      "<div class=”blue black top”>Maturski ispit -EIT</div>"
+    ]
+  },
+  {
+    "id": 173,
+    "pitanje": "Zaokružiti broj ispred tačnog odgovora. Dato je svojstvo i dodeljena mu je vrednost: \nbackground-attachment: fixed; \nZaključiti koji od ponuđenih iskaza opisuje definisani stil elementa sa pozadinskom slikom",
+    "ponudjeni_odgovori": [
+      "Pozadinska slika se pomera sa ostatkom sadržaja na strani",
+      "Pozadinska slika se ne ponavlja u okviru elementa",
+      "Pozadinska slika je nepomična (fiksirana) u odnosu na ostatak sadržaja ",
+      "Pozadinska slika se ponavlja unutar elementa"
+    ],
+    "tacni_odgovori": [
+      "Pozadinska slika je nepomična (fiksirana) u odnosu na ostatak sadržaja "
+    ]
+  },
+  {
+    "id": 174,
+    "pitanje": "Zaokružiti broj ispred traženog odgovora.\nDat je sledeći kod koji stilizuje tri elementa stranice različitim pozadinskim bojama:\n<.div style=\"backgroundcolor:red;\n\twidth:300px;\n\theight:100px;\n\trposition:relative;\n\ttop:10px;\n\tleft:80px; \n\tz-index:2\">\n</.div>\n<.div style=\"background-color:yellow;\n\twidth:300px;\n\theight:100px;\n\tposition:relative;\n\ttop:-60px;\n\tleft:35px;\n\tz-index:1;\">\n</.div>\n<.div style=\"background-color:green;\n\twidth:300px;\n\theight:100px;\n\tposition:relative;\n\ttop:-220px;\n\tleft:120px;\n\tz-index:3;\">\n</.div>",
+    "ponudjeni_odgovori": [
+      "Sloj sa zelenom pozadinom je na vrhu i preklapa ostale slojeve ",
+      "Sloj sa žutom pozadinom je na vrhu i preklapa ostale slojeve",
+      "Sloj sa crvenom pozadinom je na vrhu i preklapa ostale slojeve",
+      "Slojevi se utapaju u jednu boju - nijansu smeđe "
+    ],
+    "tacni_odgovori": [
+      "Sloj sa zelenom pozadinom je na vrhu i preklapa ostale slojeve "
+    ]
+  },
+  {
+    "id": 175,
+    "pitanje": "Zaokružite tačne iskaze. Internet je:",
+    "ponudjeni_odgovori": [
+      "Internet je svetski sistem umreženih računarskih mreža",
+      "Softver za pregled i prikaz www stranica se smatra Internetom",
+      "Podaci koji „putuju“ svetskom mrežom i skup korisnika zajedno čine Internet mrežu",
+      "Internet čini njena hardverska komponenta kao i sistem softverskih slojeva koji kontrolišu različite aspekte njene komunikacione infrastrukture"
+    ],
+    "tacni_odgovori": [
+      "Internet je svetski sistem umreženih računarskih mreža",
+      "Internet čini njena hardverska komponenta kao i sistem softverskih slojeva koji kontrolišu različite aspekte njene komunikacione infrastrukture"
+    ]
+  },
+  {
+    "id": 176,
+    "pitanje": "Zaokružiti brojeve ispred traženih odgovora.\nŠta od navedenog predstavlja skup specijalizovanih programa sa funkcijom veb servera: ",
+    "ponudjeni_odgovori": [
+      "Microsoft Internet Information Services",
+      "Microsoft SQL Server",
+      "Apache Web Server",
+      "Microsoft NT Server"
+    ],
+    "tacni_odgovori": [
+      "Microsoft Internet Information Services",
+      "Apache Web Server"
+    ]
+  },
+  {
+    "id": 177,
+    "pitanje": "Među ponuđenim iskazima zaokružiti one koje se odnose na dinamičke veb stranice: ",
+    "ponudjeni_odgovori": [
+      "Mogu pristupiti bazama podataka ",
+      "Stranice se sastoje isključivo od HTML koda",
+      "Dinamičke stranice se pišu u CSS jeziku ",
+      "Mogu slati personalizovan sadržaj pojedinačnim korisnicima",
+      "Stranice se izvršavaju na veb serveru, a rezultat ovog izvršavanja predstavlja HTML kod",
+      "Ažuriranje podataka na sajtu je komplikovanije i sporije nego kod statičkog sajta"
+    ],
+    "tacni_odgovori": [
+      "Mogu pristupiti bazama podataka ",
+      "Mogu slati personalizovan sadržaj pojedinačnim korisnicima",
+      "Stranice se izvršavaju na veb serveru, a rezultat ovog izvršavanja predstavlja HTML kod"
+    ]
+  },
+  {
+    "id": 178,
+    "pitanje": "Zaokružiti moguće naćine uključivanja CSS stila u okviru HTML strane:",
+    "ponudjeni_odgovori": [
+      "Uvežena eksterna CSS datoteka preko hiperveze u zaglavlju HTML veb stranice - External Style Sheet ",
+      "Definisan eksterni CSS stil prikazivanja u pregledaču HTML stranica - CSS plugin ",
+      "Definisan interni CSS stil u okviru head sekcije <style type=”text/css”>...</style> - Internal Style Sheet",
+      "Definisan stil u okviru elementa HTML strane - Inline style ",
+      "Definisan stil na kraju HTML strane izvan head i body sekcije - Outline style",
+      "Definisan CSS stil u okviru sekcije body, unutar taga <css></css> "
+    ],
+    "tacni_odgovori": [
+      "Uvežena eksterna CSS datoteka preko hiperveze u zaglavlju HTML veb stranice - External Style Sheet ",
+      "Definisan interni CSS stil u okviru head sekcije <style type=”text/css”>...</style> - Internal Style Sheet",
+      "Definisan stil u okviru elementa HTML strane - Inline style "
+    ]
+  },
+  {
+    "id": 179,
+    "pitanje": "Napisati liniju koda kojom se uključuje eksterna CSS datoteka style.css u okviru zaglavlja veb stranice index.html (datoteke style.css i indeks.html se nalaze u istom direktorijumu):",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "<link rel=\"stylesheet\" type=\"text/css\" href=\"style.css\">"
+    ]
+  },
+  {
+    "id": 180,
+    "pitanje": "Povezati pojmove prema zahtevu.\nSa jedne strane su dati numerisani HTML tagovi, a sa druge su navedeni indikatori. Na liniju upisati broj kojim se HTML tag povezuje sa odgovarajućim indikatorom koji će se videti na HTML stranici: ",
+    "ponudjeni_odgovori": [
+      "prikaz naslova treceg nivoa",
+      "prikaz teksta date velicine",
+      "prikaz teksta u boji",
+      "prikaz podebljanog teksta"
+    ],
+    "tacni_odgovori": [
+      "<font color=\"#ff0003\"> -> prikaz teksta u boji",
+      "<b> -> prikaz podebljanog teksta",
+      "<h3> -> prikaz naslova treceg nivoa",
+      "<font size=„3\"> -> prikaz teksta date velicine"
+    ]
+  },
+  {
+    "id": 181,
+    "pitanje": "Povezati pojmove prema zahtevu.\nSa jedne strane su dati numerisani HTML tagovi, a sa desne su navedeni indikatori. Na liniju upisati broj kojim se HTML tag povezuje sa odgovarajućim indikatorom koji će se videti na HTML stranici: ",
+    "ponudjeni_odgovori": [
+      "definisanje elementa liste",
+      "postavljanje pozadinske boje",
+      "postavljanje pozadinske slike",
+      "definisanje numerisane liste"
+    ],
+    "tacni_odgovori": [
+      "<ol> -> definisanje numerisane liste",
+      "<li> -> definisanje elementa liste",
+      "<body bgcolor=\"#ffff00\"> -> postavljanje pozadinske boje",
+      "<body background=\"0001.jpg\"> -> postavljanje pozadinske slike"
+    ]
+  },
+  {
+    "id": 182,
+    "pitanje": "Povezati pojmove prema zahtevu.\nSa jedne strane su dati numerisani HTML tagovi, a sa druge su navedeni indikatori. Na liniju upisati broj kojim se HTML tag povezuje sa odgovarajućim indikatorom koji će se videti na HTML stranici:",
+    "ponudjeni_odgovori": [
+      "Definisanje hiperlinka",
+      "Novi red u ćeliji",
+      "Nova ćelija u tabeli",
+      "Umetanje slike"
+    ],
+    "tacni_odgovori": [
+      "<tr> -> Novi red u ćeliji",
+      "<td> -> Nova ćelija u tabeli",
+      "<img src=\"slika.jpg\"> -> Umetanje slike",
+      "<a href=\"index.html\"> -> Definisanje hiperlinka"
+    ]
+  },
+  {
+    "id": 183,
+    "pitanje": "Sa jedne strane su dati internet servisi, a sa druge strane su definisane operacije koje se izvršavaju pomoću tih servisa. Na liniju ispred definisane operacije napisati broj njemu odgovarajućeg servisa.",
+    "ponudjeni_odgovori": [
+      "uspostavljanje veze sa udaljenim računarom i rad na njemu",
+      "prikaz HTML veb stranica",
+      "slanje elektronske pošte",
+      "prenos datoteka sa udaljenog servera "
+    ],
+    "tacni_odgovori": [
+      "E-mail -> slanje elektronske pošte",
+      "FTP -> prenos datoteka sa udaljenog servera ",
+      "WWW -> prikaz HTML veb stranica",
+      "Telnet -> uspostavljanje veze sa udaljenim računarom i rad na njemu"
+    ]
+  },
+  {
+    "id": 184,
+    "pitanje": "Povezati pojmove prema zahtevu.\nHTML dokument može da primi podatke od korisnika pomoću formi (formulara).\nPovežite date tagove i atribute sa njihovim definicijama: ",
+    "ponudjeni_odgovori": [
+      "Osnovni tag formulara sa kojim se kreira formular za unos podataka od strane korisnik",
+      "Definiše polje za unos podatka unutar HTML forme. ",
+      "Definiše gde proslediti podatke sa forme posle predaje (submit) forme",
+      "Određuje način na koji se podaci sa forme šalju na definisano odredište (može biti „post” ili „get“) "
+    ],
+    "tacni_odgovori": [
+      "FROM -> Osnovni tag formulara sa kojim se kreira formular za unos podataka od strane korisnika",
+      "INPUT -> Definiše polje za unos podatka unutar HTML forme. ",
+      "ACTION -> Definiše gde proslediti podatke sa forme posle predaje (submit) forme",
+      "METHOD -> Određuje način na koji se podaci sa forme šalju na definisano odredište (može biti „post” ili „get“) "
+    ]
+  },
+  {
+    "id": 185,
+    "pitanje": "Napravite redosled potrebnih koraka za prikaz statičke veb stranice unosom rednih brojeva na linije ispred opisa koraka, počev od broja 1 do broja 5. ",
+    "ponudjeni_odgovori": [
+      "Autor je kreirao stranu koja se sastoji od HTML koda i stavio je na veb server",
+      "Korisnik zahteva da vidi veb stranu (klikom na link, ukucavanjem adrese u adresnu liniju veb pretraživača i slično)",
+      "Veb server pronalazi HTML stranu koju je korisnik zahtevao",
+      "Veb server šalje pronađenu stranu klijentu - veb pretraživaču.",
+      "Veb pretraživač obrađuje dobijeni HTML kod i prikazuje korisniku uredno formatiranu stranicu sa svim elementima (slikama, linkovima, tabelama, …)"
+    ],
+    "tacni_odgovori": [
+      "1 -> Autor je kreirao stranu koja se sastoji od HTML koda i stavio je na veb server",
+      "2 -> Korisnik zahteva da vidi veb stranu (klikom na link, ukucavanjem adrese u adresnu liniju veb pretraživača i slično)",
+      "3 -> Veb server pronalazi HTML stranu koju je korisnik zahtevao",
+      "4 -> Veb server šalje pronađenu stranu klijentu - veb pretraživaču.",
+      "5 -> Veb pretraživač obrađuje dobijeni HTML kod i prikazuje korisniku uredno formatiranu stranicu sa svim elementima (slikama, linkovima, tabelama, …)"
+    ]
+  },
+  {
+    "id": 186,
+    "pitanje": "Odredite redosled potrebnih koraka za prikaz dinamičke veb stranice unosom rednih brojeva (počev od 1) na linije ispred opisa koraka.",
+    "ponudjeni_odgovori": [
+      "Veb pretraživač obrađuje dobijeni HTML kod i prikazuje korisniku stranicu sa svim elementima. ",
+      "Veb server izvršava programski kod koji je sastavni deo strane i kreira HTML kod. ",
+      "Korisnik kreira zahtev za pregled dinamičke veb strane. Zahtev se prosleđuje od klijenta (veb pretraživača) do veb servera na kome se nalazi zahtevana strana.",
+      "Autor je kreirao stranu koja se sastoji od serverskih kontrola i instrukcija u nekom programskom jeziku i stavio je na veb server. ",
+      "Veb server obrađuje zahtev korisnika i pronalazi dinamičku stranu koju je korisnik zahtevao ",
+      "Veb server šalje preko Interneta generisani HTML kod veb pretraživaču."
+    ],
+    "tacni_odgovori": [
+      "1 -> Autor je kreirao stranu koja se sastoji od serverskih kontrola i instrukcija u nekom programskom jeziku i stavio je na veb server. ",
+      "2 -> Korisnik kreira zahtev za pregled dinamičke veb strane. Zahtev se prosleđuje od klijenta (veb pretraživača) do veb servera na kome se nalazi zahtevana strana.",
+      "3 -> Veb server obrađuje zahtev korisnika i pronalazi dinamičku stranu koju je korisnik zahtevao ",
+      "4 -> Veb server izvršava programski kod koji je sastavni deo strane i kreira HTML kod. ",
+      "5 -> Veb server šalje preko Interneta generisani HTML kod veb pretraživaču.",
+      "6 -> Veb pretraživač obrađuje dobijeni HTML kod i prikazuje korisniku stranicu sa svim elementima. "
+    ]
+  },
+  {
+    "id": 187,
+    "pitanje": "Uredite pojmove prema zahtevu.\nDat je niz HTML naredbi. Upisivanjem rednog broja na predviđenu liniju (počev od broja 1 do broja 6) poređajte tačnim redosledom HTLM naredbe u skladu sa osnovnom strukturom HTML stranice:",
+    "ponudjeni_odgovori": [
+      "</body>",
+      "<head>",
+      "</html>",
+      "<html>",
+      "</head>",
+      "<body>"
+    ],
+    "tacni_odgovori": [
+      "1 -> <html>",
+      "2 -> <head>",
+      "3 -> </head>",
+      "4 -> <body>",
+      "5 -> </body>",
+      "6 -> </html>"
+    ]
+  },
+  {
+    "id": 188,
+    "pitanje": "Zaokružiti iskaz koji opisuje ulogu Domain Name Server-a:",
+    "ponudjeni_odgovori": [
+      "prevođenje domena u IP adresu",
+      "hostovanje veb sajta",
+      "vršenje funkcije glavnog čvora u lokalnoj računarskoj mreži",
+      "prikaz dinamičkih veb stranica"
+    ],
+    "tacni_odgovori": [
+      "prevođenje domena u IP adresu"
+    ]
+  },
+  {
+    "id": 189,
+    "pitanje": "Jednu od platformi za razvoj veb aplikacija razvio je i Microsoft. Zaokružiti naziv Microsoft-ove platforme za razvoj veb aplikacija:",
+    "ponudjeni_odgovori": [
+      "HTML",
+      "JSP",
+      "PHP",
+      "ASP.NET"
+    ],
+    "tacni_odgovori": [
+      "ASP.NET"
+    ]
+  },
+  {
+    "id": 190,
+    "pitanje": "ASP.NET MVC 3.0 dolazi sa novom tehnikom za definisanje pogleda (View Engine). Zaokružiti naziv ove tehnike:",
+    "ponudjeni_odgovori": [
+      "ASP.NET View Engine",
+      "Salome",
+      "Razor",
+      "Default"
+    ],
+    "tacni_odgovori": [
+      "Razor"
+    ]
+  },
+  {
+    "id": 191,
+    "pitanje": "Zokružiti od ponuđenih opcija koji symbol se koristi za komentare u ASP.NET MVC Razor sintaksi:",
+    "ponudjeni_odgovori": [
+      "//",
+      "/*...*/",
+      "<!--...-->",
+      "@*...*@"
+    ],
+    "tacni_odgovori": [
+      "@*...*@"
+    ]
+  },
+  {
+    "id": 192,
+    "pitanje": "SOAP protokol (Simple Object Access protocol) koji se koristi za razmenu podataka između računara korišćenjem veb servisa, u osnovi koristi jedan skript jezik. Zaokruživanjem rednog broja, obeležiti o kom jeziku se radi.",
+    "ponudjeni_odgovori": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "XML"
+    ],
+    "tacni_odgovori": [
+      "XML"
+    ]
+  },
+  {
+    "id": 193,
+    "pitanje": "Zaokružiti iskaz koji definiše ulogu Proxy servera:",
+    "ponudjeni_odgovori": [
+      "Omogućava prenos datoteka sa udaljenog računara i ka udaljenom računaru",
+      "Poboljšava performanse konekcije, filtrira zahteve i prosleđuje ih na pravi server",
+      "Pruža hosting različitim medijskim sadržajima (Audio, Video)",
+      "Hostuje veb strane"
+    ],
+    "tacni_odgovori": [
+      "Poboljšava performanse konekcije, filtrira zahteve i prosleđuje ih na pravi server"
+    ]
+  },
+  {
+    "id": 194,
+    "pitanje": "JZaokružiti iskaz koji dopunjuje opis ponašanja promenljivih tokom izvršenja programa napisanog u jeziku JavaScript. Tokom izvršavanja aplikacije napisane u JavaScript-u:",
+    "ponudjeni_odgovori": [
+      "Nije moguće menjati tipove promenljivih u toku izvršavanja aplikacije",
+      "Tipovi promenljivih se mogu menjati tokom izvršavanja programa",
+      "Tipovi promenljivih se obavezno menjaju tokom izvršavanja aplikacije u odgovarajući veb tip promenljive",
+      "JavaScript ne podržava tipove promeljivih"
+    ],
+    "tacni_odgovori": [
+      "Tipovi promenljivih se mogu menjati tokom izvršavanja programa"
+    ]
+  },
+  {
+    "id": 195,
+    "pitanje": "Data je ASP.NET MVC aplikacija u kojoj je kreirana nova master stranica (master layout page) koja se zove _Layout.WindowsPhone.cshtml. Ako želimo da uključimo novu master stranicu na novom pogledu (View) koji segment koda treba da iskoristimo. Zaokružiti tačan odgovor:",
+    "ponudjeni_odgovori": [
+      "@Html.ActionLink(“_Layout.WindowsPhone.cshtml”);",
+      "Layout = “~/views/Shared/_layout.WindowsPhone.cshtml”;",
+      "Layout = “Layout.WindowsPhone.cshtml”;",
+      "@Html.Partial(“_Layout.WindowsPhone.cshtml”);"
+    ],
+    "tacni_odgovori": [
+      "Layout = “~/views/Shared/_layout.WindowsPhone.cshtml”;"
+    ]
+  },
+  {
+    "id": 196,
+    "pitanje": "Zaokružiti jedan od ponuđenih tipova servisa koji može biti hostovan u konzolnoj ili desktop aplikaciji:",
+    "ponudjeni_odgovori": [
+      "ASMX",
+      "RESTful",
+      "WCF",
+      "XML"
+    ],
+    "tacni_odgovori": [
+      "WCF"
+    ]
+  },
+  {
+    "id": 197,
+    "pitanje": " Zaokružite broj ispred naziva skript jezika za izradu dinamičkih veb stranica:",
+    "ponudjeni_odgovori": [
+      "PHP",
+      "jQuery",
+      "ASP.NET",
+      "JSP",
+      "VBScript",
+      "CSS",
+      "HTML"
+    ],
+    "tacni_odgovori": [
+      "PHP",
+      "ASP.NET",
+      "JSP"
+    ]
+  },
+  {
+    "id": 198,
+    "pitanje": "U klijentskom skript jeziku Java Script postoji nekoliko mogućnosti konverzije stringa u broj. Zaokružiti funkcije koje omogućavaju te konverzije:",
+    "ponudjeni_odgovori": [
+      "Nije moguće menjati tipove promenljivih u toku izvršavanja aplikacije",
+      "Funkcija EVAL - procenjuje string i ako je moguće pretvara ga u broj",
+      "Funkcija parseINT - konvertuje string u celobrojni broj, ako je moguće",
+      "Funkcija parseFLOAT - konvertuje string u realan broj, ako je moguće",
+      "Funkcija parseDOUBLE - konvertuje string u realan broj, ako je moguće",
+      "Funkcija tryParseINT - konvertuje string u celobrojni broj, ako je moguće"
+    ],
+    "tacni_odgovori": [
+      "Funkcija EVAL - procenjuje string i ako je moguće pretvara ga u broj",
+      "Funkcija parseINT - konvertuje string u celobrojni broj, ako je moguće",
+      "Funkcija parseFLOAT - konvertuje string u realan broj, ako je moguće"
+    ]
+  },
+  {
+    "id": 199,
+    "pitanje": "Obeležiti šta od navedenog je definisano WSDL jezikom (Web Services Description Language) (zaokružiti više ponuđenih odgovora):",
+    "ponudjeni_odgovori": [
+      "Komunikacioni interfejs za veb servis",
+      "Način impelementacije metoda veb servisa",
+      "Spisak metoda veb servisa",
+      "Komunikacioni protokol za veb servis"
+    ],
+    "tacni_odgovori": [
+      "Komunikacioni interfejs za veb servis",
+      "Spisak metoda veb servisa"
+    ]
+  },
+  {
+    "id": 200,
+    "pitanje": "Microsoft .NET Framework sadrži bazne klase koje pružaju širok spektar mogućnosti. Zaokružiti elemente koji su uključeni u .NET Framework:",
+    "ponudjeni_odgovori": [
+      "klase korisničkog interfejsa",
+      "klase za pristup podacima i bazama",
+      "klase korisnika",
+      "veb server i primere baze podataka",
+      "klase za manipulaciju XML dokumenata",
+      "skript jezik koji se izvršava na klijent strani"
+    ],
+    "tacni_odgovori": [
+      "klase korisničkog interfejsa",
+      "klase za pristup podacima i bazama",
+      "klase za manipulaciju XML dokumenata"
+    ]
+  },
+  {
+    "id": 201,
+    "pitanje": "Povratne vrednosti akcije MVC kontrolera (controller action method) mogu biti različitih tipova. Zaokružiti brojeve ispred mogućih povratnih vrednosti",
+    "ponudjeni_odgovori": [
+      "ViewResult",
+      "MVCResult",
+      "ModelResult",
+      "JsonResult",
+      "RedirectResult",
+      "ASPResult"
+    ],
+    "tacni_odgovori": [
+      "ViewResult",
+      "JsonResult",
+      "RedirectResult"
+    ]
+  },
+  {
+    "id": 202,
+    "pitanje": "XML Schema (XSD) opsuje strukturu XML dokumenta Obeležiti šta od navedenog definiše XML Schema (zaokružiti više ponuđenih odgovora):",
+    "ponudjeni_odgovori": [
+      "Tipove podataka XML elemenata i atributa",
+      "Vrednosti XML elemenata i atributa",
+      "XML elemente koji predstavljaju child (deca) elemente",
+      "Uređenje child elemenata",
+      "Način sortiranja atributa u okviru elemenata",
+      "Međusobni odnos korenih (root) elemenata dokumenta"
+    ],
+    "tacni_odgovori": [
+      "Tipove podataka XML elemenata i atributa",
+      "XML elemente koji predstavljaju child (deca) elemente",
+      "Uređenje child elemenata"
+    ]
+  },
+  {
+    "id": 203,
+    "pitanje": "Data je MVC standardna ruta (default route)\nhttp://localhost/Customer/Details/5\n koja ima 3 segmenta. Prepoznati na osnovu date rute vrednosti ovih segmenata i dopuniti rečenicu:\n Ime kontrolera (Controller Name) je:_____, naziv metode (Action Method Name) je: _____ a ID parametra metode je dat sa:_____.",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "Costumer Details 5"
+    ]
+  },
+  {
+    "id": 204,
+    "pitanje": "U JavaScript jeziku svaka veb stranica ima objekte navedene u drugoj koloni. Na jednoj strani dati su opisi navedenih objekata. Povezati objekat sa odgovarajućim opisom unosom rednog broja kojim je objekat numerisan na označenu liniju",
+    "ponudjeni_odgovori": [
+      "sadrži URL adrese koje su prethodno bile posećene, kao i URL adrese koje su posećene nakon posete trenutnoj stranici",
+      "predstavlja trenutno učitani dokument i služi kao pristupna tačka sadržaju stranice",
+      "objekat najvišeg nivoa koji sadrži sve druge objekte i predstavlja prozor pretraživača",
+      "sadrži informacije o URL adresi dokumenta koji je trenutno prikazan u posmatranom prozoru"
+    ],
+    "tacni_odgovori": [
+      "window -> objekat najvišeg nivoa koji sadrži sve druge objekte i predstavlja prozor pretraživača",
+      "location -> sadrži informacije o URL adresi dokumenta koji je trenutno prikazan u posmatranom prozoru",
+      "history -> sadrži URL adrese koje su prethodno bile posećene, kao i URL adrese koje su posećene nakon posete trenutnoj stranici",
+      "document -> predstavlja trenutno učitani dokument i služi kao pristupna tačka sadržaju stranice "
+    ]
+  },
+  {
+    "id": 205,
+    "pitanje": "U JavaScript jeziku mnogi objekti imaju ugrađene funkcije (metode) koje simuliraju događaje nastale usled akcija korisnika. Unosom rednog broja metode (leva kolona) na predviđenu liniju, povežite metod i odgovarajuću akciju korisnika",
+    "ponudjeni_odgovori": [
+      "Izađe iz fokusa elementa forme",
+      "Učita stranicu u pregledač",
+      "Uđe u fokus nekog elementa forme",
+      "Izvrši slanje forme"
+    ],
+    "tacni_odgovori": [
+      "focus -> Uđe u fokus nekog elementa forme",
+      "submit -> Izvrši slanje forme",
+      "load -> Učita stranicu u pregledač",
+      "blur -> Izađe iz fokusa elementa forme"
+    ]
+  },
+  {
+    "id": 206,
+    "pitanje": "Veb obrasci mogu da sadrže različite tipove komponenti. Redni broj pod kojim je navedena kategorija komponenti upisati na liniju ispred odgovarajuće grupe komponenti veb obrazaca:",
+    "ponudjeni_odgovori": [
+      "TextBox, Label, Button, ListBox, DropDownList, DataGrid",
+      "FileSystemWatcher, EventLog, MessageQueue",
+      "SqlConnection, SqlCommand, OleDbConnection",
+      "Text Area, Table, Image, Submit Button, Reset Button"
+    ],
+    "tacni_odgovori": [
+      "HTML kontrole -> Text Area, Table, Image, Submit Button, Reset Button",
+      "Kontrole za podatke -> SqlConnection, SqlCommand, OleDbConnection",
+      "Serverske kontrole -> TextBox, Label, Button, ListBox, DropDownList, DataGrid",
+      "Sistemske kontrole -> FileSystemWatcher, EventLog, MessageQueue"
+    ]
+  },
+  {
+    "id": 207,
+    "pitanje": "IIS moduli i funkcije",
+    "ponudjeni_odgovori": [
+      "Moduli za odgovoraranje na informacije, vraćanje HTTP grešaka, preusmeravanje zahteva...",
+      "Moduli za autorizaciju URL adresa, filtriranje zahteva...",
+      "Moduli za praćenje i izveštavanje o događajima nastalim tokom procesiranja zahteva...",
+      "Moduli za obradu zahteva za statičke fajlove, vraćanje podrazumevne stranice kada klijent ne navede resurs u zahtevu, izlistavanje sadržaja direktorijuma..."
+    ],
+    "tacni_odgovori": [
+      "HTTP moduli -> Moduli za odgovoraranje na informacije, vraćanje HTTP grešaka, preusmeravanje zahteva...",
+      "Bezbednosni moduli -> Moduli za autorizaciju URL adresa, filtriranje zahteva...",
+      "Moduli za evidenciju i dijagnostiku -> Moduli za praćenje i izveštavanje o događajima nastalim tokom procesiranja zahteva...",
+      "Moduli sadrzaja -> Moduli za obradu zahteva za statičke fajlove, vraćanje podrazumevne stranice kada klijent ne navede resurs u zahtevu, izlistavanje sadržaja direktorijuma..."
+    ]
+  },
+  {
+    "id": 208,
+    "pitanje": "Među ponuđenim entitetima, odrediti entitet sa atributima koji NISU odgovarajući. Zaokružiti broj ispred traženog odgovora: ",
+    "ponudjeni_odgovori": [
+      "Entitet: STUDENT – Atributi: ime, prezime, smer, broj bodova, prosek",
+      "Entitet: DRŽAVA – Atributi: naziv, broj stanovnika, površina",
+      "Entitet: KNjIGA – Atributi: naslov, autor, godina izdanja, izdavač, adresa izdavača, telefon izdavača ",
+      "Entitet: AVION – Atributi: proizvođač, marka, godina proizvodnje, broj sedišta "
+    ],
+    "tacni_odgovori": [
+      "Entitet: KNjIGA – Atributi: naslov, autor, godina izdanja, izdavač, adresa izdavača, telefon izdavača "
+    ]
+  },
+  {
+    "id": 209,
+    "pitanje": "Zaokružite tačan iskaz:",
+    "ponudjeni_odgovori": [
+      "Primarni ključ je atribut koji mora biti celobrojnog tipa.",
+      "Primarni ključ je atribut koji ukazuje na zavisnost od neke druge tabele.",
+      "Primarni ključ je atribut koji jedinstveno identifikuje vrste u tabeli.",
+      "Ako tabela sadrži viševrednosni atribut, njemu se dodeljuje funkcija primarnog ključa."
+    ],
+    "tacni_odgovori": [
+      "Primarni ključ je atribut koji jedinstveno identifikuje vrste u tabeli."
+    ]
+  },
+  {
+    "id": 210,
+    "pitanje": "Odrediti operator koji bi trebalo koristiti u WHERE klauzuli SELECT naredbe da bi bili prikazani samo oni učenici čije prezime počinje slovom A:",
+    "ponudjeni_odgovori": [
+      "IN",
+      "LIKE",
+      "BETWEEN",
+      "IS LIKE",
+      "BEGINS WITH"
+    ],
+    "tacni_odgovori": [
+      "LIKE"
+    ]
+  },
+  {
+    "id": 211,
+    "pitanje": "Tabela UCENICI pored ostalih podataka, sadrži i vrednost stipendije. Odrediti operator koji treba upotrebiti u WHERE klauzuli SELECT naredbe da bi bili prikazani svi učenici kod kojih nije poznata i nije uneta vrednost u kolonu stipendija:",
+    "ponudjeni_odgovori": [
+      "=NULL",
+      "ISNULL",
+      "==NULL",
+      "IS NULL",
+      "LIKE NULL"
+    ],
+    "tacni_odgovori": [
+      "IS NULL"
+    ]
+  },
+  {
+    "id": 212,
+    "pitanje": "Dat je upit: SELECT * FROM ucenici WHERE odeljenje=4 OR odeljenje=7 OR odeljenje=10. Zaokružiti operator koji treba koristiti u datom upitu da bi se izbeglo višestruko korišćenje operatora OR:",
+    "ponudjeni_odgovori": [
+      "LIKE",
+      "BETWEEN",
+      "AND",
+      "IN"
+    ],
+    "tacni_odgovori": [
+      "IN"
+    ]
+  },
+  {
+    "id": 213,
+    "pitanje": "Obeležiti klauzulu koju je potrebno koristiti ukoliko lista iza rezervisane reči SELECT sadrži agregatnu funkciju i jednu ili više kolona koje nisu deo agregatne funkcije:",
+    "ponudjeni_odgovori": [
+      "HAVING klauzulu",
+      "GROUP BY klauzulu",
+      "JOIN klauzulu",
+      "ORDER BY klauzulu"
+    ],
+    "tacni_odgovori": [
+      "GROUP BY klauzulu"
+    ]
+  },
+  {
+    "id": 214,
+    "pitanje": "Zaokružiti tačan iskaz:",
+    "ponudjeni_odgovori": [
+      "Kardinalnost neke veze predstavlja odnos broja objekata koji se povezuju.",
+      "Kardinalnost neke veze predstavlja apstrakciju u kojoj se skup sličnih tipova objekata predstavlja opštim generičkim tipom (nadtipom).",
+      "Kardinalnost neke veze određuje opcionost učešća u vezi.",
+      "Kardinalnost pokazuje koliko kandidata za primarni ključ ima neki tip entiteta."
+    ],
+    "tacni_odgovori": [
+      "Kardinalnost neke veze predstavlja odnos broja objekata koji se povezuju."
+    ]
+  },
+  {
+    "id": 215,
+    "pitanje": "Data je tabela PROJEKAT nad kojom se izvršava upit: ALTER TABLE PROJEKAT ADD RokKraj date. Odrediti šta će se desiti nakon izvršenja upita.",
+    "ponudjeni_odgovori": [
+      "u tabelu PROJEKAT dodaje se ograničenje RokKraj",
+      "u tabelu PROJEKAT dodaje se kolona RokKraj",
+      "u tabeli PROJEKAT biće preimenovana kolona",
+      "u bazu podataka dodaje se tabela PROJEKAT sa samo jednom kolonom",
+      "u tabeli PROJEKAT promeniće se tip podataka u koloni RokKraj"
+    ],
+    "tacni_odgovori": [
+      "u tabelu PROJEKAT dodaje se kolona RokKraj"
+    ]
+  },
+  {
+    "id": 216,
+    "pitanje": "Data je tabela RADNIK i upit: SELECT Ime, Prezime, DATEDIFF(year, DatZap, GETDATE()) AS God FROM Radnik. Odrediti šta je rezultat upita.",
+    "ponudjeni_odgovori": [
+      "Tabela sa podacima o imenima i prezimenima radnika",
+      "Tabela sa podacima o imenima, prezimenima i broju godina koje su protekle od datuma zaposlenja radnika do kraja veka",
+      "Tabela sa podacima o imenima, prezimenima i datumima zaposlenja radnika",
+      "Tabela sa podacima o imenima, prezimenima i broju godina koje su protekle od datuma zaposlenja radnika do trenutnog datuma"
+    ],
+    "tacni_odgovori": [
+      "Tabela sa podacima o imenima, prezimenima i broju godina koje su protekle od datuma zaposlenja radnika do trenutnog datuma"
+    ]
+  },
+  {
+    "id": 217,
+    "pitanje": "Odrediti rezultat izvršavanja datog upita sa GROUP BY i HAVING AVG(Plata)>1000.",
+    "ponudjeni_odgovori": [
+      "Upit se ne izvršava zato što grupisanje mora da se izvrši ne samo po nazivu odeljenja, nego i po šifri odeljenja (BrOd)",
+      "Grupišu po odeljenjima radnici sa platom većom od prosečne plate",
+      "Prikazuju nazivi odeljenja i visina prosečne plate u njima samo za odeljenja u kojima je prosečna plata veća od 1000",
+      "Prikazuju nazivi odeljenja i visina prosečne plate u njima, pri čemu se kod određivanja proseka uzimaju u obzir samo plate veće od 1000"
+    ],
+    "tacni_odgovori": [
+      "Prikazuju nazivi odeljenja i visina prosečne plate u njima samo za odeljenja u kojima je prosečna plata veća od 1000"
+    ]
+  },
+  {
+    "id": 218,
+    "pitanje": "Odrediti šta se vidi kao rezultat datog LEFT JOIN upita.",
+    "ponudjeni_odgovori": [
+      "Nazivi svih odeljenja – i onih u kojima ima radnika i onih gde niko nije raspoređen - sa brojem radnika u svakom odeljenju",
+      "Za svakog raspoređenog radnika prikazuje se po jedan red sa nazivom odeljenja i punim imenom radnika, dok se za radnike koji nisu raspoređeni prikazuje samo puno ime radnika",
+      "Prikazuje se po jedan red za svakog raspoređenog radnika sa nazivom odeljenja i punim imenom radnika. Za radnike koji nisu raspoređeni, kao i za odeljenja u koja niko nije raspoređen, ne formiraju se redovi u rezultujućoj tabeli",
+      "Za svako odeljenje se prikazuje onoliko redova koliko radnika radi u tom odeljenju, dok se za odeljenja u kojima niko ne radi prikazuje po jedan red sa nazivom odeljenja"
+    ],
+    "tacni_odgovori": [
+      "Za svako odeljenje se prikazuje onoliko redova koliko radnika radi u tom odeljenju, dok se za odeljenja u kojima niko ne radi prikazuje po jedan red sa nazivom odeljenja"
+    ]
+  },
+  {
+    "id": 219,
+    "pitanje": "Odrediti prikaz koji je rezultat datog INNER JOIN i GROUP BY upita.",
+    "ponudjeni_odgovori": [
+      "Brojeva i naziva svih odeljenja",
+      "Brojeva i naziva svih odeljenja sa brojem radnika u njima",
+      "Brojeva i naziva odeljenja u kojima ima radnika sa brojem radnika u njima",
+      "Brojeva i naziva odeljenja u kojima nema radnika"
+    ],
+    "tacni_odgovori": [
+      "Brojeva i naziva odeljenja u kojima ima radnika sa brojem radnika u njima"
+    ]
+  },
+  {
+    "id": 220,
+    "pitanje": "Izvršava se SELECT MIN(Datum_Zaposlenja), Odsek_Id FROM Zaposleni GROUP BY Odsek_Id. Odrediti koje će vrednosti biti prikazane:",
+    "ponudjeni_odgovori": [
+      "Najraniji datum zaposlenja za svaki odsek preduzeća.",
+      "Najraniji datum zaposlenja u celom preduzeću.",
+      "Datum zaposlenja poslednjeg zaposlenog radnika u celom preduzeću.",
+      "Datum zaposlenja poslednjeg zaposlenog radnika za svaki odsek.",
+      "Datum zaposlenja najstarijeg zaposlenog radnika u svakom odseku preduzeća."
+    ],
+    "tacni_odgovori": [
+      "Najraniji datum zaposlenja za svaki odsek preduzeća."
+    ]
+  },
+  {
+    "id": 221,
+    "pitanje": "Potrebno je kreirati izveštaj koji prikazuje imena svih proizvoda čija je cena veća od prosečne cene svih proizvoda.",
+    "ponudjeni_odgovori": [
+      "SELECT naziv FROM proizvod WHERE cena > (SELECT AVG(cena) FROM proizvod)",
+      "SELECT naziv FROM proizvod WHERE cena > AVG(cena)",
+      "SELECT naziv FROM proizvod GROUP BY naziv HAVING cena > AVG(cena)",
+      "SELECT naziv FROM (SELECT AVG(cena) FROM proizvod) WHERE cena > AVG(cena)"
+    ],
+    "tacni_odgovori": [
+      "SELECT naziv FROM proizvod WHERE cena > (SELECT AVG(cena) FROM proizvod)"
+    ]
+  },
+  {
+    "id": 222,
+    "pitanje": "Izvršava se upit SELECT prezime, ime, email FROM ucenik ORDER BY prezime WHERE prosek>=4.50. Naredba se neće izvršiti. Odrediti razlog.",
+    "ponudjeni_odgovori": [
+      "Naredba se neće izvršiti jedino ako nema ni jednog odličnog učenika.",
+      "Uslov treba napisati u HAVING klauzuli",
+      "Potrebno je naznačiti redosled sortiranja (asc, desc).",
+      "Potrebno je promeniti redosled klauzula."
+    ],
+    "tacni_odgovori": [
+      "Potrebno je promeniti redosled klauzula."
+    ]
+  },
+  {
+    "id": 223,
+    "pitanje": "Tabela ARTIKLI sadrži sledeće kolone: artikl_id, naziv, kategorija, cena, kolicina. Potrebno je da se prikaže kategorija i minimalna cena artikla u svakoj kategoriji. Pri tome se traži prikaz samo onih kategorija gde je najmanja cena proizvoda veća od zadate granične vrednosti koja se prenosi upitu kroz parametar @granica. Izabrati upit koji daje traženi izveštaj:",
+    "ponudjeni_odgovori": [
+      "SELECT kategorija, MIN(cena) FROM artikli WHERE MIN(cena)>@granica GROUP BY cena",
+      "SELECT kategorija, MIN(cena) FROM artikli GROUP BY kategorija HAVING MIN(cena)>@granica",
+      "SELECT kategorija, MIN(cena) FROM artikli GROUP BY MIN(cena), kategorija HAVING MIN(cena)>@granica",
+      "SELECT kategorija, MIN(cena) FROM artikli WHERE MIN(cena)>@granica GROUP BY kategorija"
+    ],
+    "tacni_odgovori": [
+      "SELECT kategorija, MIN(cena) FROM artikli GROUP BY kategorija HAVING MIN(cena)>@granica"
+    ]
+  },
+  {
+    "id": 224,
+    "pitanje": "Tabela RADIONICA sadrži sledeće kolone: radionica_id, naziv, zanat, lokacija_id. Potrebno je da se prikaže koliko na svakoj lokaciji ima različitih zanata. Zaokružiti broj ispred upita koji daje traženi izveštaj:",
+    "ponudjeni_odgovori": [
+      "SELECT DISTINCT location_id, COUNT(zanat) FROM radionica GROUP BY lokacija_id",
+      "SELECT location_id, COUNT(zanat) FROM radionica GROUP BY lokacija_id",
+      "SELECT location_id, COUNT(DISTINCT zanat) FROM radionica GROUP BY lokacija_id",
+      "SELECT location_id, COUNT(DISTINCT zanat) FROM radionica GROUP BY zanat"
+    ],
+    "tacni_odgovori": [
+      "SELECT location_id, COUNT(DISTINCT zanat) FROM radionica GROUP BY lokacija_id2"
+    ]
+  },
+  {
+    "id": 225,
+    "pitanje": "Zaokružiti broj ispred odgovora koji predstavlja nastavak datog iskaza: Ukoliko pogled (view) treba koristiti za izmenu podataka u tabeli, pogled NE SME sadržati...",
+    "ponudjeni_odgovori": [
+      "WHERE klauzulu",
+      "Spoj više tabela",
+      "Alijas kolone",
+      "GROUP BY klauzulu"
+    ],
+    "tacni_odgovori": [
+      "GROUP BY klauzulu"
+    ]
+  },
+  {
+    "id": 226,
+    "pitanje": "Dat je upit za kreiranje pogleda i navedeni iskazi koji se odnose na dati upit. Zaokružiti broj ispred tačnog iskaza:",
+    "ponudjeni_odgovori": [
+      "Podaci u tabeli Testovi se mogu modifikovati korišćenjem pogleda Pregled_Proseka",
+      "Korišćenjem datog pogleda, podaci se mogu samo dodavati u tabelu Testovi, ali ne i menjati",
+      "Ovako dat upit izaziva grešku pri izvršenju",
+      "Korišćenjem datog pogleda, podaci iz tabele Testovi se mogu samo pregledavati, ali ne i dodavati ili menjati"
+    ],
+    "tacni_odgovori": [
+      "Korišćenjem datog pogleda, podaci iz tabele Testovi se mogu samo pregledavati, ali ne i dodavati ili menjati"
+    ]
+  },
+  {
+    "id": 227,
+    "pitanje": "Među ponuđenim alatima, obeležiti CASE alate:",
+    "ponudjeni_odgovori": [
+      "Rational Rose",
+      "Oracle Designer",
+      ".NET",
+      "Microsoft Visio",
+      "Java",
+      "SQL Express"
+    ],
+    "tacni_odgovori": [
+      "Rational Rose",
+      "Oracle Designer",
+      "Microsoft Visio"
+    ]
+  },
+  {
+    "id": 228,
+    "pitanje": "Obeležiti komande koje se smatraju komandama ažuriranja podataka u bazi podataka.",
+    "ponudjeni_odgovori": [
+      "Organizovanje podataka",
+      "Dodavanje novih podataka",
+      "Brisanje starih podataka",
+      "Vraćanje oštećenih podataka u korektno stanje",
+      "Izmena postojećih podataka",
+      "Dodela prava pristupa podacima",
+      "Izmena strukture postojećih tabela u bazi"
+    ],
+    "tacni_odgovori": [
+      "Dodavanje novih podataka",
+      "Brisanje starih podataka",
+      "Izmena postojećih podataka"
+    ]
+  },
+  {
+    "id": 229,
+    "pitanje": "Za upite sa specificiranim redosledom prikaza vrsta u rezultujućoj tabeli koristi se klauzula ORDER BY posle koje se navodi naziv kolone:",
+    "ponudjeni_odgovori": [
+      "i službena reč ASC za rastući redosled",
+      "i službena reč DESC za opadajući redosled",
+      "i službena reč ASC za opadajući redosled",
+      "i službena reč DESC za rastući redosled",
+      "službena reč se može izostaviti pri čemu se dobija rastući poredak",
+      "službena reč se može izostaviti pri čemu se dobija opadajući poredak"
+    ],
+    "tacni_odgovori": [
+      "i službena reč ASC za rastući redosled",
+      "i službena reč DESC za opadajući redosled",
+      "službena reč se može izostaviti pri čemu se dobija rastući poredak"
+    ]
+  },
+  {
+    "id": 230,
+    "pitanje": "Zaokružiti brojeve ispred naredbi koje služe za kreiranje, brisanje i izmenu strukture relacione baze i objekata koji čine relacionu bazu:",
+    "ponudjeni_odgovori": [
+      "ALTER TABLE",
+      "INSERT",
+      "CREATE TABLE",
+      "DROP TABLE",
+      "UPDATE",
+      "DELETE TABLE",
+      "ADD COLUMN",
+      "ADD CONSTRAINT"
+    ],
+    "tacni_odgovori": [
+      "ALTER TABLE",
+      "CREATE TABLE",
+      "DROP TABLE"
+    ]
+  },
+  {
+    "id": 231,
+    "pitanje": "Odrediti entitete koji sadrže odgovarajuće atribute:",
+    "ponudjeni_odgovori": [
+      "Entitet: KNJIGA – Atributi: naslov, autor, izdavač, godina izdanja",
+      "Entitet: AUTOMOBIL – Atributi: marka, godina proizvodnje, boja, vlasnik, godina rođenja vlasnika, registarski broj",
+      "Entitet: UČENIK – Atributi: ime, prezime, razred, odeljenje, broj opravdanih, broj neopravdanih, prosek",
+      "Entitet: DRŽAVA – Atributi: naziv, broj stanovnika, površina, glavni grad, broj stanovnika glavnog grada, ime gradonačelnika glavnog grada"
+    ],
+    "tacni_odgovori": [
+      "Entitet: KNJIGA – Atributi: naslov, autor, izdavač, godina izdanja",
+      "Entitet: UČENIK – Atributi: ime, prezime, razred, odeljenje, broj opravdanih, broj neopravdanih, prosek"
+    ]
+  },
+  {
+    "id": 232,
+    "pitanje": "Dati su iskazi koji se odnose na spoljašnji ključ tabele (foreign key constraint).",
+    "ponudjeni_odgovori": [
+      "Vrednost u polju spoljašnjeg ključa ne sme biti NULL",
+      "Vrednost spoljašnjeg ključa mora biti jedinstvena (unique) u koloni nad kojom je postavljeno ograničenje spoljašnjeg ključa",
+      "Vrednost u polju spoljašnjeg ključa mora biti ili NULL ili jednaka nekoj od vrednosti iz kolone na koju spoljašnji ključ referencira",
+      "Više redova u tabeli može sadržati istu vrednost u polju spoljašnjeg ključa i time pokazivati na isti red u referenciranoj tabeli",
+      "Kolona spoljašnjeg ključa ne mora sadržati isti tip podataka kao kolona na koju spoljašnji ključ referencira"
+    ],
+    "tacni_odgovori": [
+      "Vrednost u polju spoljašnjeg ključa mora biti ili NULL ili jednaka nekoj od vrednosti iz kolone na koju spoljašnji ključ referencira",
+      "Više redova u tabeli može sadržati istu vrednost u polju spoljašnjeg ključa i time pokazivati na isti red u referenciranoj tabeli"
+    ]
+  },
+  {
+    "id": 233,
+    "pitanje": "Označiti operatore koji se NE MOGU koristiti za poređenje sa podupitom koji vraća više vrednosti:",
+    "ponudjeni_odgovori": [
+      "ALL",
+      "ANY",
+      "BETWEEN",
+      "SOME",
+      "LIKE",
+      "IN"
+    ],
+    "tacni_odgovori": [
+      "BETWEEN",
+      "LIKE"
+    ]
+  },
+  {
+    "id": 234,
+    "pitanje": "Data je tabela Kupci sa strukturom: ( Id int primary key, Prezime varchar(50), Adresa varchar(50), Mesto varchar(20), Telefon varchar(5), Status varchar(8) ) i tabela NoviKupci sa strukturom: ( Id int primary key, Prezime varchar(50), Telefon varchar(20), Status varchar(8) ). Izvršava se upit: INSERT INTO NoviKupci SELECT * FROM Kupci WHERE Status <> 'Aktivan'. Odrediti šta je rezultat izvršenja datog upita:",
+    "ponudjeni_odgovori": [
+      "Kako tabela NoviKupci ima sve kolone koje postoje i u tabeli Kupci, upit se izvršava bez greške i u tabelu NoviKupci se upisuju zapisi iz tabele Kupci sa statusom koji nije Aktivan",
+      "Upit se ne izvršava, prijavljuje grešku jer se broj kolona u tabeli Kupci razlikuje od broja kolona u tabeli NoviKupci",
+      "Upit bi se izvršio bez greške da su u SELECT klauzuli podupita, umesto * navedene sve kolone tabele Kupci koje imaju svoju odgovarajuću kolonu u tabeli NoviKupci",
+      "Upit javlja grešku zbog pokušaja upisa vrednosti u polje primarnog ključa koji je automatski, tj kreira ga sama baza"
+    ],
+    "tacni_odgovori": [
+      "Upit se ne izvršava, prijavljuje grešku jer se broj kolona u tabeli Kupci razlikuje od broja kolona u tabeli NoviKupci",
+      "Upit bi se izvršio bez greške da su u SELECT klauzuli podupita, umesto * navedene sve kolone tabele Kupci koje imaju svoju odgovarajuću kolonu u tabeli NoviKupci"
+    ]
+  },
+  {
+    "id": 235,
+    "pitanje": "Kreirana je uskladištena procedura sa parametrom @br int = NULL. Pozivom procedure izvršava se upit: UPDATE Radnik SET Radnik.SifraOD = 30 WHERE Radnik.SifraOD=@br or @br IS NULL. Odrediti koji od ponuđenih iskaza su tačni:",
+    "ponudjeni_odgovori": [
+      "Svi radnici koji rade u odeljenju sa šifrom jednakoj vrednosti koja je preneta kroz parametar @br, biće preraspoređeni u odeljenje čija je šifra 30",
+      "Upit raspoređuje sve neraspoređene radnike u odeljenje sa šifrom 30",
+      "Ukoliko se parametru @br ne prenese vrednost, radnici koji su do tog momenta bili neraspoređeni, biće raspoređeni u odeljenje sa šifrom 30",
+      "Ukoliko se parametru @br ne prenese vrednost, SVI radnici će biti preraspoređeni u odeljenje čiji je brod 30"
+    ],
+    "tacni_odgovori": [
+      "Svi radnici koji rade u odeljenju sa šifrom jednakoj vrednosti koja je preneta kroz parametar @br, biće preraspoređeni u odeljenje čija je šifra 301",
+      "Ukoliko se parametru @br ne prenese vrednost, SVI radnici će biti preraspoređeni u odeljenje čiji je brod 30"
+    ]
+  },
+  {
+    "id": 236,
+    "pitanje": "Tabela Zaposleni sadrži polja: Zaposleni_Id, Ime, Prezime, Plata, Odsek_Id. Dat je upit: SELECT Zaposleni_Id, Ime, Prezime FROM Zaposleni WHERE Plata=(SELECT MAX(Plata) FROM Zaposleni GROUP BY Odsek_Id). Dati su iskazi koji opisuju efekat izvršenja upita:",
+    "ponudjeni_odgovori": [
+      "Upit se ne izvršava zato što u podupitu nije dozvoljeno korišćenje grupnih funkcija",
+      "Upit se izvršava bez greške i iz svakog odeljenja bira i prikazuje podatke o radniku koji ima najveću platu u tom odeljenju.",
+      "Upit se ne izvršava jer podupit vraća više od jedne vrste, a korišćen je operator za poređenje sa jednom vrednošću.",
+      "Ukoliko bi se izostavila GROUP BY klauzula, upit bi se izvršavao bez greške i prikazao bi jednog ili više radnika sa platom jednakoj najvećoj plati (bez obzira na odeljenje).",
+      "Kako podupit sadrži grupisanje, da bi se ceo upit izvršio bez greške, potrebno je uslov sa podupitom napisati u HAVING umesto u WHERE klauzuli"
+    ],
+    "tacni_odgovori": [
+      "Upit se ne izvršava jer podupit vraća više od jedne vrste, a korišćen je operator za poređenje sa jednom vrednošću",
+      "Ukoliko bi se izostavila GROUP BY klauzula, upit bi se izvršavao bez greške i prikazao bi jednog ili više radnika sa platom jednakoj najvećoj plati (bez obzira na odeljenje)."
+    ]
+  },
+  {
+    "id": 237,
+    "pitanje": "Zaokružiti brojeve pod kojima su navedene klauzule SQL naredbe u kojima se mogu koristiti aritmetičke operacije:",
+    "ponudjeni_odgovori": [
+      "SELECT",
+      "FROM",
+      "WHERE",
+      "ORDER BY"
+    ],
+    "tacni_odgovori": [
+      "SELECT",
+      "WHERE"
+    ]
+  },
+  {
+    "id": 238,
+    "pitanje": "Izvršava se sledeći upit: SELECT cena FROM proizvod WHERE cena IN (101,125,150,350) AND (cena BETWEEN 125 AND 140 OR cena >150). Odrediti koje dve vrednosti može vratiti ova naredba:",
+    "ponudjeni_odgovori": [
+      "101",
+      "150",
+      "125",
+      "110",
+      "350"
+    ],
+    "tacni_odgovori": [
+      "125",
+      "350"
+    ]
+  },
+  {
+    "id": 239,
+    "pitanje": "Zaokružiti brojeve ispred komandi koje se mogu koristiti za ažuriranje postojećih podataka u bazi:",
+    "ponudjeni_odgovori": [
+      "DELETE",
+      "MERGE",
+      "SELECT",
+      "UPDATE"
+    ],
+    "tacni_odgovori": [
+      "MERGE",
+      "UPDATE"
+    ]
+  },
+  {
+    "id": 240,
+    "pitanje": "Kreirane su tabele SKOLA i OSNOVNASKOLA. U tabelu OSNOVNASKOLA treba upisati podatke o osnovnim školama prepisivanjem potrebnih vrednosti iz tabele SKOLA. Zaokružiti brojeve ispred upita koji će javiti grešku pri izvršenju:",
+    "ponudjeni_odgovori": [
+      "select * into OsnovneSkole from Skola where tip='osnovna'",
+      "insert into OsnovneSkole select * from Skola where tip='osnovna'",
+      "insert into OsnovneSkole(skolaID, Naziv) select s.skolaID, s.Naziv from Skola as s where tip='osnovna'",
+      "insert into OsnovneSkole select s.skolaID, s.Naziv, s.gradID from Skola as s where tip='osnovna'"
+    ],
+    "tacni_odgovori": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": 241,
+    "pitanje": "Kreirane su i popunjene podacima tabele Korisnik i Prijatelji. Izvršavanjem upita dobija se tabela sa podacima. Obeležiti koji od navedenih podataka će biti prikazani u pojedinim redovima rezultujuće tabele:",
+    "ponudjeni_odgovori": [
+      "Ana, 1",
+      "Ana, 2",
+      "Steva, 1",
+      "Steva, 2",
+      "Marta, 1",
+      "Marta, 2",
+      "Petra, 0",
+      "Petra, 1"
+    ],
+    "tacni_odgovori": [
+      "Marta, 2",
+      "Petra, 1"
+    ]
+  },
+  {
+    "id": 242,
+    "pitanje": "Zaokružiti brojeve ispred ključnih reči koje se NE KORISTE za obeležavanje ograničenja (constraints) u jeziku SQL:",
+    "ponudjeni_odgovori": [
+      "Foreign key",
+      "Unique",
+      "Distinct",
+      "Check",
+      "Convert",
+      "Union",
+      "Not Null",
+      "Except"
+    ],
+    "tacni_odgovori": [
+      "DISTINCT",
+      "CONVERT",
+      "UNION",
+      "EXEPT"
+    ]
+  },
+  {
+    "id": 243,
+    "pitanje": "Odrediti entitete koji sadrže odgovarajuće atribute.",
+    "ponudjeni_odgovori": [
+      "Entitet: STUDENT – Atributi: ime, prezime, smer, broj bodova, prosek",
+      "Entitet: KNJIGA – Atributi: naslov, autor, godina izdanja, izdavač, adresa izdavača, telefon izdavača",
+      "Entitet: AVION – Atributi: proizvođač, marka, godina proizvodnje, broj sedišta",
+      "Entitet: DRŽAVA – Atributi: naziv, broj stanovnika, površina",
+      "Entitet: SAJAM – Atributi: naziv, broj izlagača, pokrovitelj, adresa pokrovitelja, kontakt osoba pokrovitelja",
+      "Entitet: TURISTIČKA AGENCIJA – Atributi: naziv, adresa, godina osnivanja, vlasnik, stručna kvalifikacija vlasnika, zaposleni, stručna kvalifikacija zaposlenih"
+    ],
+    "tacni_odgovori": [
+      "Entitet: STUDENT – Atributi: ime, prezime, smer, broj bodova, prosek",
+      "Entitet: AVION – Atributi: proizvođač, marka, godina proizvodnje, broj sedišta",
+      "Entitet: DRŽAVA – Atributi: naziv, broj stanovnika, površina"
+    ]
+  },
+  {
+    "id": 244,
+    "pitanje": "Obeležiti entitete kod kojih je izvršen adekvatan izbor jedinstvenog identifikatora. Zaokružiti brojeve ispred traženih odgovora:",
+    "ponudjeni_odgovori": [
+      "jedinstveni matični broj građanina (JMBG) za entitet OSOBA",
+      "datum rođenja za entitet OSOBA",
+      "ISBN broj za entitet KNJIGA",
+      "registarska oznaka za AUTOMOBIL",
+      "destinacija za entitet ARANŽMAN",
+      "režiser za entitet FILM"
+    ],
+    "tacni_odgovori": [
+      "jedinstveni matični broj građanina (JMBG) za entitet OSOBA",
+      "ISBN broj za entitet KNJIGA",
+      "registarska oznaka za AUTOMOBIL"
+    ]
+  },
+  {
+    "id": 245,
+    "pitanje": "Odrediti tačan iskaz o operatoru ANY koji se primenjuje sa podupitom koji vraća više vrednosti:",
+    "ponudjeni_odgovori": [
+      "Operator ANY može da se koristi ispred ključne reči DISTINCT.",
+      "Operator ANY vrši poređenje sa svim vrednostima koje vraća podupit i vraća TRUE ako sve vrednosti podupita zadovoljavaju uslov",
+      "Operator ANY vrši poređenje sa svim vrednostima koje vraća podupit i vraća TRUE ako bilo koja od vrednosti podupita zadovoljava uslov",
+      "Operatoru ANY može da prethodi operator LIKE ili operator IN.",
+      "Operatoru ANY mora da prethodi operator poređenja (=, <>, >, >=, <, <=)",
+      "Uslov =ANY(skup vrednosti) je ekvivalentan uslovu IN (skup vrednosti)"
+    ],
+    "tacni_odgovori": [
+      "Operator ANY vrši poređenje sa svim vrednostima koje vraća podupit i vraća TRUE ako bilo koja od vrednosti podupita zadovoljava uslov",
+      "Operatoru ANY mora da prethodi operator poređenja (=, <>, >, >=, <, <=)",
+      "Uslov =ANY(skup vrednosti) je ekvivalentan uslovu IN (skup vrednosti)"
+    ]
+  },
+  {
+    "id": 246,
+    "pitanje": "Kreirana je tabela SKOLA, a zatim su u nju upisani podaci izvršavanjem sledećih naredbi. Za dati upit, treba proceniti scenario koji će se desiti i zaokruživanjem rednih brojeva ispred iskaza, označiti moguće ishode: select * into StrucneSkole from Skola",
+    "ponudjeni_odgovori": [
+      "Kreira se kopija tabele Skola - nova tabela pod imenom StrucneSkole iste strukture kao i tabela Skola i u nju se prepisuju svi podaci iz tabele Skola",
+      "Ukoliko tabela sa imenom StrucneSkole postoji u bazi, kreira se nova sa imenom StrucneSkole(1) i u nju se prepisuju svi redovi iz tabele Skola",
+      "Ukoliko tabela sa imenom StrucneSkole postoji u bazi, ne kreira se nova, samo se u postojeću prepisuju redovi iz tabele Skola",
+      "Ukoliko tabela sa imenom StrucneSkole postoji u bazi, upit javlja grešku",
+      "Ukoliko se doda uslov where 1=2 upit se izvršava, kreira se nova tabela iste strukture kao i tabela Skola, ali se u nju ne upisuje ni jedan red",
+      "Ukoliko se doda uslov where 1=2 upit javlja grešku jer je 1=2 uvek netačno tj. False",
+      "Upit javlja grešku jer se ključna reč into koristi isključivo u kombinaciji sa insert"
+    ],
+    "tacni_odgovori": [
+      "Kreira se kopija tabele Skola - nova tabela pod imenom StrucneSkole iste strukture kao i tabela Skola i u nju se prepisuju svi podaci iz tabele Skola",
+      "Ukoliko tabela sa imenom StrucneSkole postoji u bazi, upit javlja grešku",
+      "Ukoliko se doda uslov where 1=2 upit se izvršava, kreira se nova tabela iste strukture kao i tabela Skola, ali se u nju ne upisuje ni jedan red"
+    ]
+  },
+  {
+    "id": 247,
+    "pitanje": "Dopuniti rečenicu navodeći naziv normalne forme: Ukoliko ni jedan atribut relacije nije viševrednosni, niti kompozitni, tj. ne može se rastaviti, kažemo da je relacija u _________________________ normalnoj formi.",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "prvoj"
+    ]
+  },
+  {
+    "id": 248,
+    "pitanje": "Dopuniti rečenicu navodeći naziv normalne forme: Ukoliko svi atributi relacije koji nisu deo ključa zavise od svakog atributa koji je deo ključa kažemo da je relacija u _____________ normalnoj formi.",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "drugoj"
+    ]
+  },
+  {
+    "id": 249,
+    "pitanje": "Dopuniti rečenicu navodeći naziv normalne forme: Ukoliko svi neključni (sporedni) atributi relacije ne zavise od nekog drugog neključnog atributa, tj. ako ne postoji tranzitivna zavisnost bilo kog sporednog atributa od bilo kog ključa te relacije, kažemo da je relacija u _______________ normalnoj formi.",
+    "ponudjeni_odgovori": [],
+    "tacni_odgovori": [
+      "trećoj"
+    ]
+  },
+  {
+    "id": 250,
+    "pitanje": "Napisati na crtama ispred logičkih operacija redne brojeve njihovih prioriteta:",
+    "ponudjeni_odgovori": [
+      "Najvisi prioritet",
+      "Srednji prioritet",
+      "Najnizi prioritet"
+    ],
+    "tacni_odgovori": [
+      "OR -> Najnizi prioritet",
+      "NOT -> Najvisi prioritet",
+      "AND -> Najnizi prioritet"
+    ]
+  },
+  {
+    "id": 251,
+    "pitanje": "Data je tabela GEOGRAFIJA koja pored ostalih podataka sadrži nazive gradova i država (Naziv nvarchar(50)). Svakoj grupi gradova pridružiti po jedan uslov unosom rednog broja kojim je uslov numerisan na liniju ispred liste gradova:",
+    "ponudjeni_odgovori": [
+      "where Naziv like 'L__ %'",
+      "where Naziv like '__ %N%'",
+      "where Naziv like '% L%'",
+      "where Naziv like '_L%'",
+      "where Naziv like '__ %A'"
+    ],
+    "tacni_odgovori": [
+      "SIJERA LEONE, SVETA LUCIJA -> where Naziv like '% L%'",
+      "LA VALETA, LA KORUNJA -> where Naziv like '__ %A'",
+      "EL RENO, LA KORUNJA -> where Naziv like '__ %N%'",
+      "EL SALVADOR, EL RENO -> where Naziv like '_L%'",
+      "LAS VEGAS, LOS ANGELES -> where Naziv like 'L__ %'"
+    ]
+  },
+  {
+    "id": 252,
+    "pitanje": "Ispisati na crtama ispred relacija redni broj pod kojim je navedena odgovarajuća kardinalnost veze:",
+    "ponudjeni_odgovori": [
+      "1 : 1",
+      "1 : M",
+      "M : M"
+    ],
+    "tacni_odgovori": [
+      "VLASNIK – BROJ TELEFONA -> 1 : M",
+      "NASTAVNIK - PREDMET -> M : M",
+      "OSOBA - PASOS -> 1 : 1",
+      "KUPAC – MODEL AUTOMOBILA -> M : M",
+      "UTAKMICA – GRAD DOMAĆIN -> 1 : M"
+    ]
+  },
+  {
+    "id": 253,
+    "pitanje": "Upisati redni broj počev od 1 na liniju ispred rezervisane reči tako da odgovara redosledu navođenja pri formiranju upita.",
+    "ponudjeni_odgovori": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "tacni_odgovori": [
+      "SELECT -> 1",
+      "FROM -> 2",
+      "WHERE -> 3",
+      "GROUP BY -> 4",
+      "ORDER BY -> 5"
+    ]
+  },
+  {
+    "id": 254,
+    "pitanje": "Data je tabela RADNIK, tabela ODELJENJE i više SQL upita. Potrebno je povezati upite i njihova značenja upisom broja upita na odgovarajuću liniju.",
+    "ponudjeni_odgovori": [
+      "prikazuje samo odeljenja u kojima ima radnika i samo radnike raspoređene u odeljenjima",
+      "Prikazuje sva odeljenja (i ona u kojima ima i ona u kojima nema radnika) i samo one radnike koji su raspoređeni u odeljenja",
+      "Prikazuje sve radnike (i koji jesu i koji nisu raspoređeni u odeljenja) i samo ona odeljenja u kojima ima radnika"
+    ],
+    "tacni_odgovori": [
+      "SELECT odeljenje.imeod, radnik.prezime FROM odeljenje RIGHT JOIN radnik ON radnik.brod = odeljenje.brod -> Prikazuje sve radnike (i koji jesu i koji nisu raspoređeni u odeljenja) i samo ona odeljenja u kojima ima radnika",
+      "SELECT odeljenje.imeod, radnik.prezime FROM odeljenje INNER JOIN radnik ON radnik.brod = odeljenje.brod -> Prikazuje samo odeljenja u kojima ima radnika i samo radnike raspoređene u odeljenjima",
+      "SELECT odeljenje.imeod, radnik.prezime FROM odeljenje LEFT JOIN radnik ON radnik.brod = odeljenje.brod -> Prikazuje sva odeljenja (i ona u kojima ima i ona u kojima nema radnika) i samo one radnike koji su raspoređeni u odeljenja"
+    ]
+  },
+  {
+    "id": 255,
+    "pitanje": "Data je tabela RADNIK, tabela ODELJENJE i više SQL upita. Potrebno je povezati upite i njihova značenja upisom broja datog ispred opisa značenja upita na odgovarajuću liniju.",
+    "ponudjeni_odgovori": [
+      "Prikazuje samo radnike koji nisu raspoređeni u odeljenja",
+      "Prikazuje sve radnike (i koji jesu i koji nisu raspoređeni u odeljenja) i samo ona odeljenja u kojima ima radnika",
+      "Prikazuje sva odeljenja - i ona u kojima ima i one u kojima nema radnika i sve radnike – i one koji su raspoređeni u odeljenja, kao i one koji nisu raspoređeni",
+      "Prikazuje samo odeljenja u kojima nema radnika"   
+    ],
+    "tacni_odgovori": [
+      "SELECT odeljenje.imeod, radnik.prezime FROM odeljenje LEFT JOIN radnik ON radnik.brod = odeljenje.brod WHERE radnik.brod IS NULL -> Prikazuje samo odeljenja u kojima nema radnika",
+      "SELECT odeljenje.imeod, radnik.prezime FROM odeljenje FULL JOIN radnik ON radnik.brod = odeljenje.brod -> Prikazuje sva odeljenja - i ona u kojima ima i one u kojima nema radnika i sve radnike – i one koji su raspoređeni u odeljenja, kao i one koji nisu raspoređeni",
+      "SELECT odeljenje.imeod, radnik.prezime FROM odeljenje RIGHT JOIN radnik ON radnik.brod = odeljenje.brod WHERE odeljenje.brod IS NULL -> Prikazuje samo radnike koji nisu raspoređeni u odeljenja"
+    ]
+  },
+  {
+    "id": 256,
+    "pitanje": "Na levoj strani su navedene kategorije SQL komandi, a sa desne su nabrojane komande. Na liniju ispred komande upisati broj pod kojim je navedena kategorija kojoj komanda pripada:",
+    "ponudjeni_odgovori": [
+      "DDL – Data Definition Language",
+      "DML – Data Manipulation Language",
+      "DCL – Data Control Language",
+      "TCL – Transaction Control Language"
+    ],
+    "tacni_odgovori": [
+      "GRANT -> DCL – Data Control Language",
+      "UPDATE -> DML – Data Manipulation Language",
+      "COMMIT -> TCL – Transaction Control Language",
+      "DROP -> DDL – Data Definition Language",
+      "DELETE -> DML – Data Manipulation Language",
+      "ALTER -> DDL – Data Definition Language"
+    ]
+  },
+  {
+    "id": 257,
+    "pitanje": "Tabela ZAPOSLENI je kreirana i popunjena podacima. Potrebno je povezati upit i opis rezultata njegovog izvršenja.",
+    "ponudjeni_odgovori": [
+      "Svi radnici koji su rukovodioci nekom drugom radniku",
+      "Svi radnici koji nisu rukovodioci nikom",
+      "Svi radnici koji nemaju nadređene rukovodioce",
+      "Svi radnici koji imaju nadređenog rukovodioca",
+      "Prazna tabela"
+    ],
+    "tacni_odgovori": [
+      "select * from zaposleni where id not in (select distinct rukovodilacId from zaposleni) -> Prazna tabela",
+      "select * from zaposleni where id not in (select rukovodilacId from zaposleni where rukovodilacId is not null) -> Svi radnici koji nemaju nadređene rukovodioce",
+      "select * from zaposleni where rukovodilacId is null -> Svi radnici koji nisu rukovodioci nikom"
+    ]
+  }
+]

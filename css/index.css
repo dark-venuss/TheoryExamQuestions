@@ -1,0 +1,41 @@
+.grade {
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--success);
+    margin-bottom: 1rem;
+}
+
+.congratulations {
+    font-size: 24px;
+    font-weight: bold;
+    color: #10b981;
+    margin: 1.5rem 0;
+    animation: bounceIn 0.8s ease;
+    text-shadow: 0 2px 4px rgba(16, 185, 129, 0.3);
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.3);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    70% {
+        transform: scale(0.95);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.7;
+    }
+}
